@@ -1,0 +1,57 @@
+# =============================================================================
+# Source toggles
+# =============================================================================
+ENABLE_ROCKETCHAT=false
+ENABLE_SERVICENOW=true
+ENABLE_VIVA_ENGAGE=false
+
+# =============================================================================
+# Rocket.Chat Configuration
+# =============================================================================
+ROCKETCHAT_URL=https://open.rocket.chat
+ROCKETCHAT_USER_ID=
+ROCKETCHAT_AUTH_TOKEN=
+CHANNELS=support
+
+# =============================================================================
+# ServiceNow Community Configuration
+# =============================================================================
+# The community redirects community.servicenow.com -> www.servicenow.com/community
+SERVICENOW_BASE_URL=https://www.servicenow.com/community
+# Stable Khoros site key found in RSS/API URLs (unlikely to change)
+SERVICENOW_SITE_KEY=cgfwn76974
+SERVICENOW_USERNAME=
+SERVICENOW_PASSWORD=
+# Board IDs from the URL pattern: .../community/<slug>/bd-p/<board-id>
+# Example: developer-forum, now-platform-forum, feedback-forum
+SERVICENOW_COMMUNITIES=developer-forum
+
+# =============================================================================
+# Viva Engage Configuration (stub — not yet implemented)
+# =============================================================================
+VIVA_ENGAGE_CLIENT_ID=
+VIVA_ENGAGE_CLIENT_SECRET=
+VIVA_ENGAGE_TENANT_ID=
+VIVA_ENGAGE_COMMUNITIES=
+
+# =============================================================================
+# Newsletter Configuration (shared)
+# =============================================================================
+DAYS_TO_FETCH=90
+
+# =============================================================================
+# Ollama Configuration
+# =============================================================================
+OLLAMA_HOST=http://localhost:11434
+OLLAMA_MODEL=granite4.1:8b
+
+# =============================================================================
+# Output Configuration
+# =============================================================================
+DATA_DIR=data
+OUTPUT_DIR=output
+
+# =============================================================================
+# Token Limit Configuration
+# =============================================================================
+CONTEXT_WINDOW_LIMIT=8192
