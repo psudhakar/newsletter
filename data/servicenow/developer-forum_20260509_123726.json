@@ -1,0 +1,234 @@
+{
+  "source": "servicenow",
+  "channel": "developer-forum",
+  "channel_title": "Developer forum",
+  "fetch_method": "RSS",
+  "fetched_at": "2026-05-09T17:37:26.660994+00:00",
+  "date_range": {
+    "oldest": "2026-02-08T17:37:25Z",
+    "latest": "2026-05-09T17:37:26Z"
+  },
+  "message_count": 20,
+  "messages": [
+    {
+      "ts": "Fri, 08 May 2026 19:33:28 GMT",
+      "u": {
+        "username": "VinayK541412178"
+      },
+      "msg": "Hi All, I need a button/URL on catalog item form. on click, I need an excel sheet need to be generated and downloaded with prepopulated data from the catalog variables along with headers. Please suggest. could you please help me with the approach/design with code Thanks, Vinay",
+      "subject": "Need to generate and download Excel with a button on Catalog Item",
+      "url": "https://www.servicenow.com/community/developer-forum/need-to-generate-and-download-excel-with-a-button-on-catalog/m-p/3540039#M1255106",
+      "kudos": 0,
+      "reply_count": 0
+    },
+    {
+      "ts": "Fri, 08 May 2026 15:39:58 GMT",
+      "u": {
+        "username": "RahulY00040"
+      },
+      "msg": "Hello friends, I would like to understand if Discovery Map is required for effective and complete SW reconciliation? I saw few SW models and they were reconciling successfully even if Discovery Map is missing. In face, even if discovery map is missing UI action on SW Model record shows Matching Discovery Models. So would like to understand if its required for Reconciliation? Also, what's the significance of fields such as Version condition, edition condition, etc. Is it to locate the SW Discovery Models? Thanks in advance, Rahul Yamgar",
+      "subject": "Is Discovery Map required for SW Reconciliation?",
+      "url": "https://www.servicenow.com/community/developer-forum/is-discovery-map-required-for-sw-reconciliation/m-p/3539923#M1255101",
+      "kudos": 0,
+      "reply_count": 0
+    },
+    {
+      "ts": "Fri, 08 May 2026 14:26:09 GMT",
+      "u": {
+        "username": "matthew_hughes"
+      },
+      "msg": "In a catalogue item, I've got the following container: However, what I've noticed is that for the New URL Status question, if I select Disposed , it messes up the alignment: I was just wondering if there is a way I could create some sort of block or gap that would help fill out the container so that when Disposed is selected for the New URL Status question, then the Current Owner and New Owner , and Current Provider and New Provider questions are re-aligned again.",
+      "subject": "How to add a block or gap within a container",
+      "url": "https://www.servicenow.com/community/developer-forum/how-to-add-a-block-or-gap-within-a-container/m-p/3539893#M1255094",
+      "kudos": 0,
+      "reply_count": 0
+    },
+    {
+      "ts": "Fri, 08 May 2026 14:09:56 GMT",
+      "u": {
+        "username": "BharatC"
+      },
+      "msg": "Automatically Create JSON Files in GitHub from ServiceNow RITMs Modern DevOps workflows often require storing structured request data from ServiceNow into external repositories like GitHub for automation, auditing, integrations, and CI/CD pipelines. In this article, I’ll explain how to automatically generate a JSON file in GitHub whenever a Request Item (RITM) is submitted in ServiceNow. Using an Async Business Rule and GitHub REST API, we will: Capture submitted catalog variables Convert variables into JSON format Encode the content Send data to GitHub using REST API Automatically create a JSON file inside a GitHub repository Solution Flow Service Catalog Item ↓ RITM Created ↓ Async Business Rule Triggered ↓ Capture Catalog Variables ↓ Convert Variables to JSON ↓ Base64 Encode JSON ↓ Send Request to GitHub API ↓ JSON File Created in GitHub Repository Step 1: Generate GitHub Personal Access Token To allow ServiceNow to communicate securely with GitHub, create a Personal Access Token (PAT). Steps Login to GitHub Go to: Profile → Settings → Developer Settings Open: Personal Access Tokens Create either: Fine-grained token (Recommended) Classic token Provide permissions: Repository Access Contents → Read & Write Generate the token Copy and store it securely Best Practice Do not hardcode tokens inside scripts. Store sensitive values in: System Properties Credentials Credential Aliases Step 2: Create REST Integration in ServiceNow Create a REST Message record for GitHub communication. Authentication Use: Username → GitHub Username Password → GitHub Personal Access Token Example Endpoint https://api.github.com/repos/ <owner>/<repo>/contents/<folder>/file_name.json You can also create a GET method to verify whether the file already exists in GitHub. Step 3: Create Async Business Rule The Business Rule will: Trigger when a Request Item is created Read submitted catalog variables Build a JSON payload Create a JSON file in GitHub Business Rule Configuration Field Value Table sc_req_item When to Run Async Insert True Example Condition current.cat_item.name == 'Standard Laptop' Business Rule Script (function executeRule(current, previous) { try { // Store standard fields var storeVariables = { request_number: current.number + '', requested_for: current.requested_for.getDisplayValue(), short_description: current.short_description + '' }; // Best Practice: // Store values in System Properties or Credentials var githubToken = 'YOUR_GITHUB_TOKEN'; var githubRepo = 'YOUR_REPOSITORY'; var githubOwner = 'YOUR_GITHUB_USERNAME'; // Fetch catalog variables var itemOptions = new GlideRecord('sc_item_option_mtom'); itemOptions.addQuery('request_item', current.sys_id); itemOptions.query(); while (itemOptions.next()) { var option = itemOptions.sc_item_option.getRefRecord(); if (option.isValidRecord()) { var varName = option.item_option_new.name.toString(); var varValue = option.value.toString(); storeVariables[varName] = varValue; } } // Convert variables into JSON var jsonVariables = JSON.stringify(storeVariables, null, 2); gs.info('Variables JSON: \\n' + jsonVariables); // Encode JSON content var encodedContent = GlideStringUtil.base64Encode(jsonVariables); // GitHub request body var requestBody = { message: 'Creating JSON file from ServiceNow RITM ' + current.number, content: encodedContent, branch: 'main' }; // Create REST call var r = new sn_ws.RESTMessageV2(); r.setHttpMethod('PUT'); r.setEndpoint( ' https://api.github.com/repos/ ' + githubOwner + '/' + githubRepo + '/contents/RequestItem/' + current.number + '.json' ); r.setRequestHeader( 'Content-Type', 'application/json' ); r.setRequestHeader( 'Authorization', 'Bearer ' + githubToken ); r.setRequestBody( JSON.stringify(requestBody) ); var response = r.execute(); var responseBody = response.getBody(); var httpStatus = response.getStatusCode(); if (httpStatus == 201) { gs.info( 'GitHub file created successfully' ); } else { gs.error( 'Failed to create GitHub file. Status: ' + httpStatus + ', Response: ' + responseBody ); } } catch (ex) { gs.error( 'Error sending RITM to GitHub: ' + ex.message ); } })(current, previous); Example JSON Output { \"request_number\": \"RITM0010001\", \"requested_for\": \"John Doe\", \"short_description\": \"Laptop Request\", \"ram\": \"16GB\", \"storage\": \"512GB SSD\", \"operating_system\": \"Windows 11\" } Benefits of This Integration Supports DevOps automation Enables CI/CD integrations Maintains structured request records Useful for auditing and orchestration Simplifies external integrations",
+      "subject": "Blog: ServiceNow to Github Integration",
+      "url": "https://www.servicenow.com/community/developer-forum/blog-servicenow-to-github-integration/m-p/3539881#M1255092",
+      "kudos": 0,
+      "reply_count": 0
+    },
+    {
+      "ts": "Fri, 08 May 2026 13:55:11 GMT",
+      "u": {
+        "username": "ServiceNow Use6"
+      },
+      "msg": "Hi, The requirement is ' Please merge all email notification for when a case is assigned in one email notification instead of different emails for each team. In the filter, user \"not any of\" so teams receive these notification by default with the ability to opt out.' The problem is, when i select one of the assignment groups in the list of assignment groups from notifications and create a customer case, it is not creating any email notification. I have done this so far Business Rule: (function executeRule(current, previous /*null when async*/) { gs.eventQueue('case.assigned.merge.notify',current,current.assignment_group.toString(), current.assignment_group.toString()); })(current, previous); Regards Suman P.",
+      "subject": "One notification email for all teams when a case is assigned",
+      "url": "https://www.servicenow.com/community/developer-forum/one-notification-email-for-all-teams-when-a-case-is-assigned/m-p/3539863#M1255088",
+      "kudos": 0,
+      "reply_count": 0
+    },
+    {
+      "ts": "Fri, 08 May 2026 13:21:15 GMT",
+      "u": {
+        "username": "EricG2"
+      },
+      "msg": "Hey Team: I'm having a lot of difficulty finding how the OOB methodology for Business Duration is calculated. I've seen several posts with scripts available, and they all return bad information or NAN values when i attempt them. My script is pretty simple for the moment var answer = ''; var start = new GlideDateTime(current.work_start); var end = new GlideDateTime(current.work_end); var now = new GlideDateTime(); answer = GlideDateTime.subtract(end,start); gs.info(\"The new duration is \"+answer); My goal is to compare the two date/time fields and return the # days and # hours between the two. currently I'm getting this as my answer \" The new duration is 1969-12-01 07:38:53\" Start date = 04/07/2026 15:43:23 End date = 05/08/2026 08:05:44 The OOB method returns a value of 7 Days 11 Hours 16 Minutes. Which is the format i want. However, if I understand the methodology, the duration calcs this using 24 hours. Which is probably correct, however, I want it to be 10 hours (time during the business day) so that duration is more like 24 days(which is what i get in Excel). If i do a straight difference between Start and End dates, I do get 31 days.",
+      "subject": "Understanding and changing the OOB Calculation for Business duration",
+      "url": "https://www.servicenow.com/community/developer-forum/understanding-and-changing-the-oob-calculation-for-business/m-p/3539839#M1255086",
+      "kudos": 0,
+      "reply_count": 0
+    },
+    {
+      "ts": "Fri, 08 May 2026 12:49:53 GMT",
+      "u": {
+        "username": "Javier Tirado1"
+      },
+      "msg": "Are you struggling with the color of the badges in Employee Center? Colors don't seem to match the state of the records? I bring you the solution! It seems it's a temporary issue as the widget is quite new, but SN Devs didn't seem to have had in count the states of Requests (Closed Complete / Incomplete / Skipped), thus rendering the badge of those state as blue and confusing My Requests users. You can update the color scheme of your badges by modifying the Script Include RequestLabelColorConstants [sn_ex_sp.RequestLabelColorConstants] to include other states and customize the colors (although I recommend to modify colors from the theme record of your portal). KEEP IN MIND! The state label must only have the first character in upper-case , and only the first one. If you write 'Closed Complete' it won't work, as the scripts fetch the reference flattening the string and then UpperCasing the first character.",
+      "subject": "Employee Center Badges Color in My Request widget",
+      "url": "https://www.servicenow.com/community/developer-forum/employee-center-badges-color-in-my-request-widget/m-p/3539828#M1255083",
+      "kudos": 0,
+      "reply_count": 0
+    },
+    {
+      "ts": "Fri, 08 May 2026 12:43:57 GMT",
+      "u": {
+        "username": "sakshinitna"
+      },
+      "msg": "Introduction — ServiceNow and Jira ServiceNow: ServiceNow is a platform used by IT teams to manage incidents, requests, and services in one place, helping organisations keep their operations running smoothly. Jira: Jira is a tool mainly used by development teams to track bugs, manage tasks, and plan their work using agile methods like Scrum Why integrate ServiceNow and Jira? In many organisations, IT teams and development teams use different tools, which can create communication gaps. Integrating ServiceNow and Jira helps both teams stay aligned, share updates easily, and resolve issues faster without switching platforms. Prerequisites — Login and Setup ServiceNow — Personal Developer Instance (PDI) To follow this guide, you need access to a ServiceNow instance. If you are using a PDI: Go to https://developer.servicenow.com and sign in or create a free account Request a Personal Developer Instance Note your instance URL: https://devXXXXXX.service-now.com Login with admin credentials Jira — Free Cloud Account Go to https://atlassian.net and sign up for free Create a new Jira Software project (Team-managed) Note your project KEY (e.g., KAN, SN, IT) Generate an API token: Profile → Manage Account → Security → API Tokens Copy and store the token securely — it is shown only once ---- ——————Let’s get started with the ServiceNow–Jira integration.————------- 1. System Properties Store your Jira credentials securely in System Properties rather than hardcoding them. In service now, Go to System Properties > All Properties and create these one by one: Property Name Value x_jira.instance_url https://yourcompany.atlassian.net x_jira.username your-jira-login@email.com x_jira.api_token your-api-token-from-atlas s i an x_jira.project_key KAN (your Jira project key) Using System Properties instead of hardcoded credentials means you can update credentials without touching scripts. It also keeps sensitive tokens out of source code — a security best practice. 2. Script Include — JiraIntegrationUtils We use a Script Include to keep all Jira logic in one place instead of repeating it in multiple Business Rules, making it easier to maintain and update. This script acts as a utility that handles Jira operations like creating tickets, updating status, adding comments, and managing API calls—serving as a reusable bridge between ServiceNow and Jira. Go to System Definitions > Script Include and create one - var JiraIntegrationUtils = Class.create(); JiraIntegrationUtils.prototype = { initialise: function() { this.instanceUrl = gs .getProperty('x_jira.instance_url'); this.username = g s.getProperty('x_jira.username'); this.apiToken = g s.getProperty('x_jira.api_token'); this.projectKey = g s.getProperty('x_jira.project_key'); this.authHeader = 'Basic ' + GlideStringUtil.base64Encode(this.username + ':' + this.apiToken); }, // ───────────────────────────────────────── // CREATE JIRA TICKET // ───────────────────────────────────────── createJiraTicket: function(incidentGR) { try { if (!incidentGR || !incidentGR.isValidRecord()) { gs.error('Invalid incident record'); return null; } var endpoint = this.instanceUrl + '/rest/api/3/issue'; // 🔹 Priority Mapping var priorityMap = { '1': 'Highest', '2': 'High', '3': 'Medium', '4': 'Low', '5': 'Lowest' }; var jiraPriority = priorityMap[incidentGR.getValue('priority')] || 'Medium'; // 🔹 Issue Type Mapping var issueTypeMap = { 'hardware': 'Task', 'software': 'Task', 'network': 'Task', 'inquiry': 'Task', 'database': 'Task' }; var issueType = issueTypeMap[incidentGR.getValue('category')] || 'Task'; // 🔹 Data Extraction var incNumber = incidentGR.getValue('number'); var shortDesc = incidentGR.getValue('short_description') || 'No short description'; var description = incidentGR.getValue('description') || 'No description'; var caller = incidentGR.caller_id.getDisplayValue() || 'N/A'; var category = incidentGR.category.getDisplayValue() || 'N/A'; var priority = incidentGR.priority.getDisplayValue() || 'N/A'; // 🔹 Payload (ADF format) var payload = { fields: { project: { key: this.projectKey }, summary: '[' + incNumber + '] ' + shortDesc, description: { type: 'doc', version: 1, content: [ { type: 'paragraph', content: [{ type: 'text', text: 'ServiceNow Incident: ' + incNumber }] }, { type: 'paragraph', content: [{ type: 'text', text: 'Caller: ' + caller }] }, { type: 'paragraph', content: [{ type: 'text', text: 'Category: ' + category }] }, { type: 'paragraph', content: [{ type: 'text', text: 'Priority: ' + priority }] }, { type: 'paragraph', content: [{ type: 'text', text: 'Description: ' + description }] } ] }, issuetype: { name: issueType }, priority: { name: jiraPriority } } }; // 🔹 REST Call var request = new s n _ w s. RESTMessageV2(); request.setEndpoint(endpoint); request.setHttpMethod('POST'); request.setRequestHeader('Authorisation', this.authHeader); request.setRequestHeader('Content-Type', 'application/json'); request.setRequestHeader('Accept', 'application/json'); request.setRequestBody(JSON.stri n gify(payload)); request.setHttpTimeout(30000); var response = request.execute(); var statusCode = response.getStatusCode(); var body = response.getBody(); gs.info('Jira Create Response [' + statusCode + ']: ' + body); if (statusCode == 201) { var parsed = JSON.parse(body); return parsed.key; } g s.error('Jira creation failed: ' + body); return null; } catch (e) { gs.error('createJiraTicket ERROR: ' + e.message); return null; } }, // ───────────────────────────────────────── // GET TRANSITIONS // ───────────────────────────────────────── getTransitions: function(jiraKey) { try { var endpoint = this.instanceUrl + '/rest/api/3/issue/' + jiraKey + '/transitions'; var request = new s n_ w s .RESTMessageV2(); request.setEndpoint(endpoint); request.setHttpMethod('GET'); request.setRequestHeader('Authorisation', this.authHeader); request.setRequestHeader('Accept', 'application/json'); var response = request.execute(); if (response.getStatusCode() == 200) { return JSON.parse(response.getBody()).transitions || []; } return []; } catch (e) { gs.error('getTransitions ERROR: ' + e.message); return []; } }, // ───────────────────────────────────────── // UPDATE STATUS // ───────────────────────────────────────── updateJiraStatus: function(jiraKey, transitionName) { try { var transitions = this.getTransitions(jiraKey); var transitionId = null; for (var i = 0; i < transitions.length; i++) { if (transitions[i].name.toLowerCase() === transitionName.toLowerCase()) { transitionId = transitions[i].id; break; } } if (!transitionId) { gs.warn('Transition not found: ' + transitionName); return false; } var endpoint = this.instanceUrl + '/rest/api/3/issue/' + jiraKey + '/transitions'; var payload = { transition: { id: transitionId } }; var request = new s n_w s.RESTMessageV2(); request.setEndpoint(endpoint); request.setHttpMethod('POST'); request.setRequestHeader('Authorisation', this.authHeader); request.setRequestHeader('Content-Type', 'application/json'); request.setRequestBody(JSON.s trin gify(payload)); var response = request.execute(); return response.getStatusCode() == 204; } catch (e) { gs.error('updateJiraStatus ERROR: ' + e.message); return false; } }, // ───────────────────────────────────────── // ADD COMMENT // ───────────────────────────────────────── addComment: function(jiraKey, commentText) { try { var endpoint = this.instanceUrl + '/rest/api/3/issue/' + jiraKey + '/comment'; var payload = { body: { type: 'doc', version: 1, content: [{ type: 'paragraph', content: [{ type: 'text', text: commentText }] }] } }; var request = new s n_ w s.RESTMessageV2(); request.setEndpoint(endpoint); request.setHttpMethod('POST'); request.setRequestHeader('Authorisation', this.authHeader); request.setRequestHeader('Content-Type', 'application/json'); request.setRequestBody(JSON. str ing if y(payload)); var response = request.execute(); return response.getStatusCode() == 201; } catch (e) { gs.error('addComment ERROR: ' + e.message); return false; } }, type: 'JiraIntegrationUtils' }; 3. Business Rules — Outbound Sync (ServiceNow → Jira) i. Business Rule 1 — Create Jira Ticket on Incident Insert Purpose: When a new incident is created in ServiceNow, this rule automatically creates a corresponding Jira ticket and stores the Jira ticket key (e.g., KAN-7) in the u_jira_ticket_key field on the incident. Configuration: Setting Value Table incident When after Insert ✅ Checked Update ❌ Unchecked Filter Condition priority = 1 or 2 Active Yes (function executeRule(current, previous) { try { // ───────────────────────────────────────── // GUARD 1: Skip if already linked to Jira // ───────────────────────────────────────── if (current.getValue('u_jira_ticket_key')) { gs.info('JIRA BR: Already linked, skipping. Key: ' + current.getValue('u_jira_ticket_key')); return; } // ───────────────────────────────────────── // GUARD 2: Skip if created by web hook // (prevents infinite loop when Jira creates SN incident) // ───────────────────────────────────────── if (g s. getUserName() === 'system' || g s.getUserName() === 'admin' && current.getValue('category') === 'software' && current.getValue('short_description').indexOf('[Jira') === 0) { gs.info('JIRA BR: Skipping web hook-created incident'); return; } gs.info('JIRA BR Insert: Processing incident ' + current.number); // ───────────────────────────────────────── // CREATE JIRA TICKET // ───────────────────────────────────────── var jira = new JiraIntegrationUtils(); var jiraKey = jira.createJiraTicket(current); gs.info('JIRA BR Insert: Jira key returned = ' + jiraKey); if (!jiraKey) { g s.error('JIRA BR Insert: Failed to get Jira key for ' + current.number); return; } // ───────────────────────────────────────── // SAVE JIRA KEY BACK TO INCIDENT // Use separate GlideRecord — NOT current.update() // ───────────────────────────────────────── var g r = new GlideRecord('incident'); g r.addQuery('number', current.number); gr.query(); if (g r.next()) { g r.setValue('u_jira_ticket_key', jiraKey); g r.setValue('work_notes', ' 🔗 Jira ticket auto-created: ' + jiraKey + '\\nView in Jira: ' + g s.getProperty('x_jira.instance_url') + '/browse/' + jiraKey ); gr.setWorkflow(false); gr.autoSysFields(false); var saved = g r.update(); if (saved) { gs.info('JIRA BR Insert: ✅ Saved ' + jiraKey + ' to incident ' + current.number); } else { g s.error('JIRA BR Insert: ❌ Failed to save Jira key to ' + current.number); } } else { g s.error('JIRA BR Insert: ❌ Could not find incident ' + current.number + ' to update'); } } catch(e) { gs.error('JIRA BR Insert EXCEPTION: ' + e.message); } })(current, previous); ii. Business Rule 2 — Sync State Change to Jira Purpose: When an agent changes the state of an incident in ServiceNow (e.g., from New to Resolved), this BR automatically moves the corresponding Jira ticket to the matching status and adds a comment. Configuration: Setting Value Table incident When after Insert ❌ Unchecked Update ✅ Checked Condition current.state.changes() && u_jira_ticket_key != empty Active Yes (function executeRule(current, previous) { try { var jiraKey = current.getValue('u_jira_ticket_key'); // Exit if no Jira ticket linked if (!jiraKey || jiraKey.trim() === '') { return; } // Exit if state didn't actually change if (!current.state.changes()) { return; } var newState = current.getValue('state'); var oldState = previous.getValue('state'); gs.info('JIRA BR Update: State changed from ' + oldState + ' to ' + newState + ' for ' + current.number); // Map ServiceNow state → Jira transition name // Adjust these transition names to match YOUR Jira project workflow var transitionMap = { '1': 'To Do', // New '2': 'In Progress', // In Progress '3': 'In Progress', // On Hold → keep In Progress in Jira '4': 'In Progress', // Awaiting User Info '5': 'In Progress', // Awaiting Problem '6': 'Done', // Resolved '7': 'Done' // Closed }; var transition = transitionMap[newState]; if (!transition) { g s.warn('JIRA BR Update: No transition mapped for state ' + newState); return; } var jira = new JiraIntegrationUtils(); var success = jira.updateJiraStatus(jiraKey, transition); if (success) { // Add comment to Jira about the state change var stateDisplay = current.state.getDisplayValue(); jira.addComment( jiraKey, 'ServiceNow incident ' + current.number + ' state changed to: ' + stateDisplay + '\\nUpdated by: ' + g s.getUserDisplayName() ); gs.info('JIRA BR Update: Successfully synced state to Jira ' + jiraKey); } } catch(e) { g s.error('JIRA BR Update error for ' + current.number + ': ' + e.message); } })(current, previous); 4. Custom Field — u_jira_ticket_key A custom field is added to the Incident table to store the linked Jira ticket key (e.g., KAN-7). This field is the bridge between the two systems — every lookup and sync operation uses this key to find the matching record on both sides. Table: incident Column name: u_jira_ticket_key Type: String, Max length: 40 5. Scripted REST API — Inbound Sync (Jira → ServiceNow) What is a Scripted REST API? It’s a way in ServiceNow to create your own custom API endpoint where you control what happens when an external system (like Jira) sends a request. Why use it instead of a standard API? Because it lets you handle Jira’s web hook data in your own way — process events, map fields properly, avoid loops, and respond cleanly — instead of just exposing raw table data. System Web Services > Scripted REST APIs > New Field Value Name Jira Web hook Receiver API ID jira_web hook Active ✅ Then add a Resource : Field Value Name Receive Jira Update HTTP Method POST Relative Path /update Requires Authentication 6. How the Jira Web hook Works Jira web hooks are configured in Jira Settings > System > Web hooks . When an issue event occurs in Jira, it sends an HTTP POST request to your ServiceNow endpoint with a JSON payload containing all issue details including the event type, issue key, current status, priority, summary, and description. 6.4 Endpoint Configuration Setting Value API Name Jira Web hook Receiver API ID jira_web hook Resource Name Receive Jira Update HTTP Method POST Relative Path /update Full Endpoint URL https://devXXXXXX.service-now.com/api/[namespace]/jira_webhook/update Conclusion The ServiceNow-Jira bidirectional integration demonstrated here is a production-grade solution that eliminates the operational gap between ITSM and development teams. By leveraging ServiceNow's native capabilities — Script Includes, Business Rules, and Scripted REST APIs — alongside Jira's web hook system, we have built a seamless sync without any third-party middleware. Rather than two teams working in silos, both tools now function as a unified system — incidents flow automatically, statuses stay in sync, and every change is logged with a full audit trail.",
+      "subject": "ServiceNow & Jira — Bidirectional Integration",
+      "url": "https://www.servicenow.com/community/developer-forum/servicenow-amp-jira-bidirectional-integration/m-p/3539824#M1255082",
+      "kudos": 0,
+      "reply_count": 0
+    },
+    {
+      "ts": "Fri, 08 May 2026 10:54:18 GMT",
+      "u": {
+        "username": "lakshmi2002"
+      },
+      "msg": "Hi All, I encountered an issue in a Flow Designer flow where the execution failed while attempting to create a record due to a \"Create\" ACL restriction on the target table. The ACL has now been updated to grant the required create access to all users. Could you please suggest how to resume or refresh the same Flow execution context so that it continues from where it failed? Specifically, is there a way to achieve this using a background script or fix script ? Could you please suggest a solution for it. Thank you,",
+      "subject": "How to Refresh a Failed Flow after resolving error",
+      "url": "https://www.servicenow.com/community/developer-forum/how-to-refresh-a-failed-flow-after-resolving-error/m-p/3539758#M1255067",
+      "kudos": 0,
+      "reply_count": 0
+    },
+    {
+      "ts": "Fri, 08 May 2026 10:31:06 GMT",
+      "u": {
+        "username": "rah dev"
+      },
+      "msg": "Hi Everyone, I am trying to implement a requirement in ServiceNow email notifications where: If the recipient user belongs to this group, the incident link should open in SOW Workspace. If the user does not belong to this group, the link should open in Classic Backend view. I am using the following Email Script: (function runMailScript(current, template, email, email_action, event) { var instanceUrl = gs.getProperty('glide.servlet.uri'); var sysId = current.sys_id.toString(); var number = current.number.toString(); var helpdeskGroupId = '477a05d153013010b846ddeeff7b1225'; // Default: Classic view var recordLink = instanceUrl + 'incident.do?sys_id=' + sysId; var recipientEmail = (email.address || '').toString(); var userGr = new GlideRecord('sys_user'); userGr.addQuery('email', recipientEmail); userGr.setLimit(1); userGr.query(); if (userGr.next()) { var gmGr = new GlideRecord('sys_user_grmember'); gmGr.addQuery('user', userGr.sys_id); gmGr.addQuery('group', helpdeskGroupId); gmGr.setLimit(1); gmGr.query(); if (gmGr.next()) { recordLink = instanceUrl + 'now/sow/record/incident/' + sysId; } } template.print( 'Incident: <a href=\"' + recordLink + '\" style=\"color:#0070d2; font-weight:bold;\">' + number + '</a>' ); })(current, template, email, email_action, event); The issue is: Even when the user belongs to this group, the notification link still opens in Classic View instead of SOW Workspace. Has anyone implemented a similar requirement successfully? Is there a better way to identify the actual recipient/logged-in user in Notification Email Scripts? Any guidance would be appreciated.",
+      "subject": "notification trigger to different place",
+      "url": "https://www.servicenow.com/community/developer-forum/notification-trigger-to-different-place/m-p/3539749#M1255064",
+      "kudos": 0,
+      "reply_count": 0
+    },
+    {
+      "ts": "Fri, 08 May 2026 10:19:40 GMT",
+      "u": {
+        "username": "ServiceNow Use6"
+      },
+      "msg": "Hi, I have a requirement, kindly advise if it is feasible and possible to create Drop down menu with child cases in the ALL Records Section in SNOW. I created it using Core UI but they want it for CSM. Kindly help. Regards Suman P.",
+      "subject": "create Drop down menu with child cases in the ALL Records Section",
+      "url": "https://www.servicenow.com/community/developer-forum/create-drop-down-menu-with-child-cases-in-the-all-records/m-p/3539739#M1255062",
+      "kudos": 0,
+      "reply_count": 0
+    },
+    {
+      "ts": "Fri, 08 May 2026 10:15:25 GMT",
+      "u": {
+        "username": "George_1"
+      },
+      "msg": "Why is this sys_user_group record read only, tried with security_admin as well",
+      "subject": "Sys user group read only",
+      "url": "https://www.servicenow.com/community/developer-forum/sys-user-group-read-only/m-p/3539735#M1255061",
+      "kudos": 0,
+      "reply_count": 0
+    },
+    {
+      "ts": "Fri, 08 May 2026 09:09:52 GMT",
+      "u": {
+        "username": "SomaP"
+      },
+      "msg": "Hi devs, I have a simple requirement that is proving difficult to implement. The requirement is navigating from an alert record to the alert view on the Crisis Map within Crisis Management on the BCM Workspace. The issue is that clicking into an alert view on the crisis map doesn't alter the URL so I have no way of navigating there from the alert record. I have opted to create an optional page parameter of alertId so I can pass the sys_id of the alert record into the UI Builder (UIB) page, then use that property to mimic the events fired when an alert card is clicked. I've had to modify the data resource within the controller to cater to this extra sys_id. It all seems to be working but the mimicked events are fired from the successful load of the 'Get crisis map alerts' data resource within the crisis map controller so every time the alert list is re-ordered or filters are applied, the events fire again and bring up the alert view for the alert brought in through the optional page parameter. So that's the context. If you have any constructive criticism for this approach, I will wholeheartedly welcome it, but continuing with this approach, my question boils down to this. The events are firing conditionally on the presence of the optional page parameter. Is there anyway to clear or modify this optional page parameter so I can control when these events fire and prevent them firing again? I've tried clearing the URL with a navigation event but that doesn't clear the optional page parameter. Any help would be appreciated! Thanks all!",
+      "subject": "Clearing or modifying an optional page parameter within UI Builder",
+      "url": "https://www.servicenow.com/community/developer-forum/clearing-or-modifying-an-optional-page-parameter-within-ui/m-p/3539701#M1255055",
+      "kudos": 0,
+      "reply_count": 0
+    },
+    {
+      "ts": "Fri, 08 May 2026 08:58:18 GMT",
+      "u": {
+        "username": "Cat"
+      },
+      "msg": "Hi All, I've created an automation which handles tickets going on hold and automatically sends email chasers. When a ticket is put on hold awaiting caller, the initial notification is sent to advise the user that the ticket has been placed on hold awaiting their response: However, in addition to this notification, they are also received the standard comment added notification which is triggered by the incident.commented event. I only want them to receive the on hold notification, but I also want them to receive other comments in case the agent decides to message the user while the ticket is already on hold awaiting caller. Does anyone know how I can configure this? I don't want the end user to get 2 emails when it is put on hold:",
+      "subject": "Email notification configuration help",
+      "url": "https://www.servicenow.com/community/developer-forum/email-notification-configuration-help/m-p/3539696#M1255054",
+      "kudos": 0,
+      "reply_count": 0
+    },
+    {
+      "ts": "Fri, 08 May 2026 08:56:53 GMT",
+      "u": {
+        "username": "ab_19_CSL"
+      },
+      "msg": "I am trying to complete my Agile Development 2.0 Certification in a learning Zurich instance and can't find where to edit the Sprint instance. What am I missing? In the community the suggestion is to edit this in the system property but I have searched All navigation and can't find system property.",
+      "subject": "Update Sprint duration in Zurich learning instance",
+      "url": "https://www.servicenow.com/community/developer-forum/update-sprint-duration-in-zurich-learning-instance/m-p/3539694#M1255053",
+      "kudos": 0,
+      "reply_count": 0
+    },
+    {
+      "ts": "Fri, 08 May 2026 07:17:17 GMT",
+      "u": {
+        "username": "DanaiM"
+      },
+      "msg": "Hello everyone, I have not been able to find any resources on this so I am asking the community. When you view a dashboard you can edit click Edit > gear Icon (Dashboard Settings): What I want to do is hide certain lists or toggles from the settings panel, so that some or all users cannot see them or change them. For example, the 'Data refresh' and 'Insights' lists. Is there any way I can do this, preferably only for users that are not admins? Thanks, Danai",
+      "subject": "How to hide settings in editing mode for dashboards in Platform Analytics",
+      "url": "https://www.servicenow.com/community/developer-forum/how-to-hide-settings-in-editing-mode-for-dashboards-in-platform/m-p/3539639#M1255049",
+      "kudos": 0,
+      "reply_count": 0
+    },
+    {
+      "ts": "Fri, 08 May 2026 06:29:16 GMT",
+      "u": {
+        "username": "jayeshyadav252"
+      },
+      "msg": "Background: We have an approval workflow configured in ServiceNow where approvers need to request additional information or clarification from the ticket creator before making an approval decision for a custom table record. Requirement: I'm looking for an out-of-the-box (OOB) solution where: An approver can directly contact the ticket creator to request more details about an approval ticket The creator receives a notification about the information request The creator can respond back to the approver with the requested details The approver is notified when the creator provides the information Any guidance or best practices would be greatly appreciated!!!",
+      "subject": "Out-of-the-Box Solution for Approver-Creator Communication in ServiceNow Approval Process",
+      "url": "https://www.servicenow.com/community/developer-forum/out-of-the-box-solution-for-approver-creator-communication-in/m-p/3539609#M1255044",
+      "kudos": 0,
+      "reply_count": 0
+    },
+    {
+      "ts": "Fri, 08 May 2026 04:47:35 GMT",
+      "u": {
+        "username": "Kachu"
+      },
+      "msg": "We have a requirement where we have XSLT structure and like to Parse the values on to the XSLT and generate PDF. Do any one have worked with XSLT in servicenow and cerated certain PDF ?",
+      "subject": "Does any one have Parsed XSLT and generated PDF In servicenow",
+      "url": "https://www.servicenow.com/community/developer-forum/does-any-one-have-parsed-xslt-and-generated-pdf-in-servicenow/m-p/3539559#M1255037",
+      "kudos": 0,
+      "reply_count": 0
+    },
+    {
+      "ts": "Fri, 08 May 2026 04:21:49 GMT",
+      "u": {
+        "username": "lsaulon"
+      },
+      "msg": "When a user selects \"Create New Article\", display clear, read-only guidance for each Knowledge Base showing its Objective, Intended Audience, and Eligible Contributors. This information appears contextually beside the Knowledge Base selection field, enabling authors to make an informed decision and reduce misplacement, rework, and downstream governance correction. Is it feasible doing it in servicenow?",
+      "subject": "Display text in Create New Article view",
+      "url": "https://www.servicenow.com/community/developer-forum/display-text-in-create-new-article-view/m-p/3539550#M1255035",
+      "kudos": 0,
+      "reply_count": 0
+    },
+    {
+      "ts": "Fri, 08 May 2026 04:07:08 GMT",
+      "u": {
+        "username": "George_1"
+      },
+      "msg": "How to add a record producer as form in workspace.",
+      "subject": "Record producer in workspace",
+      "url": "https://www.servicenow.com/community/developer-forum/record-producer-in-workspace/m-p/3539543#M1255033",
+      "kudos": 0,
+      "reply_count": 0
+    }
+  ]
+}

@@ -1,0 +1,1361 @@
+{
+  "channel": "support",
+  "room_id": "eFwou2EY5S7bvYWPY",
+  "fetched_at": "2026-05-08T10:26:04.825052",
+  "date_range": {
+    "oldest": "2026-04-08T10:26:03.876566Z",
+    "latest": "2026-05-08T10:26:03.876566Z"
+  },
+  "message_count": 24,
+  "messages": [
+    {
+      "_id": "ZMzPYTp9NxJ4Jfm5L",
+      "t": "videoconf",
+      "msg": "",
+      "groupable": false,
+      "blocks": [
+        {
+          "type": "video_conf",
+          "blockId": "69f5ce1f5646551dc56a58bf",
+          "callId": "69f5ce1f5646551dc56a58bf",
+          "appId": "videoconf-core"
+        }
+      ],
+      "ts": "2026-05-02T10:12:48.050Z",
+      "u": {
+        "_id": "4ijqLC69hcAqhGqoh",
+        "username": "davron",
+        "name": "Davron"
+      },
+      "rid": "eFwou2EY5S7bvYWPY",
+      "unread": true,
+      "_updatedAt": "2026-05-02T10:12:48.091Z",
+      "mentions": [],
+      "channels": [],
+      "urls": []
+    },
+    {
+      "_id": "xaIO8ZMcRNGh4e4Nd",
+      "rid": "eFwou2EY5S7bvYWPY",
+      "msg": "Assalomu alaykum",
+      "ts": "2026-05-01T09:29:05.030Z",
+      "u": {
+        "_id": "4ijqLC69hcAqhGqoh",
+        "username": "davron",
+        "name": "Davron"
+      },
+      "unread": true,
+      "_updatedAt": "2026-05-01T09:29:11.651Z",
+      "md": [
+        {
+          "type": "PARAGRAPH",
+          "value": [
+            {
+              "type": "PLAIN_TEXT",
+              "value": "Assalomu alaykum"
+            }
+          ]
+        }
+      ],
+      "mentions": [],
+      "channels": [],
+      "urls": [],
+      "translationProvider": "google-translate",
+      "translations": {
+        "de": "Assalomu alaykum",
+        "en": "Assalomu alaykum",
+        "fa": "السلام علیکم",
+        "hr": "Assalomu alejkum",
+        "pt": "Assalomu alaykum",
+        "ru": "Assalomu alaykum",
+        "tr": "Selamünaleykum",
+        "zh": "阿萨拉姆阿莱库姆",
+        "zh-CN": "阿萨拉姆阿莱库姆",
+        "zh-TW": "阿薩拉姆阿萊庫姆"
+      }
+    },
+    {
+      "_id": "if5orHdIxqe8QpUBo",
+      "rid": "eFwou2EY5S7bvYWPY",
+      "msg": "Hi",
+      "ts": "2026-04-30T11:51:16.771Z",
+      "u": {
+        "_id": "JYW7CFYGutRi2qrxP",
+        "username": "mariah12",
+        "name": "mariahjcamona"
+      },
+      "unread": true,
+      "_updatedAt": "2026-04-30T11:51:23.141Z",
+      "md": [
+        {
+          "type": "PARAGRAPH",
+          "value": [
+            {
+              "type": "PLAIN_TEXT",
+              "value": "Hi"
+            }
+          ]
+        }
+      ],
+      "mentions": [],
+      "channels": [],
+      "urls": [],
+      "translationProvider": "google-translate",
+      "translations": {
+        "de": "Hallo",
+        "en": "Hi",
+        "fa": "سلام",
+        "hr": "Bok",
+        "pt": "Oi",
+        "ru": "Привет",
+        "tr": "MERHABA",
+        "zh": "你好",
+        "zh-CN": "你好",
+        "zh-TW": "你好"
+      }
+    },
+    {
+      "_id": "KpfhduTajPivKEvvL",
+      "rid": "eFwou2EY5S7bvYWPY",
+      "tmid": "hKmQLxGGm7YtYvrbk",
+      "tshow": true,
+      "msg": "Hey, you do not have permission to create channels here..but still if you want to then spin up your instance",
+      "ts": "2026-04-29T17:06:10.352Z",
+      "u": {
+        "_id": "cWy2ZBYerfny6sf6J",
+        "username": "devansh.kansagra",
+        "name": "Devansh Kansagra"
+      },
+      "unread": true,
+      "_updatedAt": "2026-04-29T17:06:14.471Z",
+      "md": [
+        {
+          "type": "PARAGRAPH",
+          "value": [
+            {
+              "type": "PLAIN_TEXT",
+              "value": "Hey, you do not have permission to create channels here..but still if you want to then spin up your instance"
+            }
+          ]
+        }
+      ],
+      "mentions": [],
+      "channels": [],
+      "urls": [],
+      "translationProvider": "google-translate",
+      "translations": {
+        "de": "Hey, du hast hier keine Berechtigung, Kanäle zu erstellen... aber wenn du es trotzdem möchtest, kannst du deine Instanz starten.",
+        "en": "Hey, you do not have permission to create channels here..but still if you want to then spin up your instance",
+        "fa": "سلام، شما اینجا اجازه ایجاد کانال ندارید... اما اگر هنوز می‌خواهید، نمونه خود را راه‌اندازی کنید.",
+        "hr": "Hej, nemaš dopuštenje za stvaranje kanala ovdje... ali ipak ako želiš, pokreni svoju instancu.",
+        "pt": "Olá, você não tem permissão para criar canais aqui... mas, se ainda assim quiser, pode criar sua instância.",
+        "ru": "Привет, у вас нет разрешения на создание каналов здесь... но если хотите, запустите свой экземпляр.",
+        "tr": "Merhaba, burada kanal oluşturma izniniz yok... ama yine de isterseniz kendi örneğinizi başlatabilirsiniz.",
+        "zh": "嗨，你没有权限在这里创建频道……不过如果你还是想创建，那就启动你的实例吧。",
+        "zh-CN": "嗨，你没有权限在这里创建频道……不过如果你还是想创建，那就启动你的实例吧。",
+        "zh-TW": "嗨，你沒有權限在這裡創建頻道……不過如果你還是想創建，那就啟動你的實例吧。"
+      }
+    },
+    {
+      "_id": "R4Sw3RA3JgPAxyHSu",
+      "rid": "eFwou2EY5S7bvYWPY",
+      "msg": "HII",
+      "ts": "2026-04-29T08:47:48.684Z",
+      "u": {
+        "_id": "jQALRsWHxwSwso3L5",
+        "username": "Admin01",
+        "name": "Aarav"
+      },
+      "unread": true,
+      "_updatedAt": "2026-04-29T08:47:55.299Z",
+      "md": [
+        {
+          "type": "PARAGRAPH",
+          "value": [
+            {
+              "type": "PLAIN_TEXT",
+              "value": "HII"
+            }
+          ]
+        }
+      ],
+      "mentions": [],
+      "channels": [],
+      "urls": [],
+      "translationProvider": "google-translate",
+      "translations": {
+        "de": "DAS",
+        "en": "THIS",
+        "fa": "این",
+        "hr": "OVAJ",
+        "pt": "ESSE",
+        "ru": "ЭТОТ",
+        "tr": "BU",
+        "zh": "这",
+        "zh-CN": "这",
+        "zh-TW": "這"
+      }
+    },
+    {
+      "_id": "mzUIBOCUfGMnpCu4P",
+      "rid": "eFwou2EY5S7bvYWPY",
+      "msg": "привет, помощь нужна?",
+      "tmid": "dOeiDPpGZUjlfqEWH",
+      "tshow": true,
+      "ts": "2026-04-28T02:25:49.383Z",
+      "u": {
+        "_id": "LERZXR9axkeq5Sv4o",
+        "username": "YURADNS",
+        "name": "Юра"
+      },
+      "unread": true,
+      "_updatedAt": "2026-04-28T02:25:55.965Z",
+      "md": [
+        {
+          "type": "PARAGRAPH",
+          "value": [
+            {
+              "type": "PLAIN_TEXT",
+              "value": "привет, помощь нужна?"
+            }
+          ]
+        }
+      ],
+      "mentions": [],
+      "channels": [],
+      "urls": [],
+      "translationProvider": "google-translate",
+      "translations": {
+        "de": "Hallo, benötigen Sie Hilfe?",
+        "en": "Hello, do you need help?",
+        "fa": "سلام، به کمک نیاز دارید؟",
+        "hr": "Pozdrav, treba li vam pomoć?",
+        "pt": "Olá, você precisa de ajuda?",
+        "ru": "привет, помощь нужна?",
+        "tr": "Merhaba, yardıma ihtiyacınız var mı?",
+        "zh": "你好，需要帮忙吗？",
+        "zh-CN": "你好，需要帮忙吗？",
+        "zh-TW": "你好，需要幫忙嗎？"
+      }
+    },
+    {
+      "_id": "dOeiDPpGZUjlfqEWH",
+      "rid": "eFwou2EY5S7bvYWPY",
+      "msg": "Привет",
+      "ts": "2026-04-26T20:26:04.576Z",
+      "u": {
+        "_id": "c6LmT5sFuzDWJNeBF",
+        "username": "M1GEL",
+        "name": "M1GEL"
+      },
+      "unread": true,
+      "_updatedAt": "2026-04-28T02:25:54.601Z",
+      "md": [
+        {
+          "type": "PARAGRAPH",
+          "value": [
+            {
+              "type": "PLAIN_TEXT",
+              "value": "Привет"
+            }
+          ]
+        }
+      ],
+      "mentions": [],
+      "channels": [],
+      "urls": [],
+      "translationProvider": "google-translate",
+      "translations": {
+        "de": "Hallo",
+        "en": "Hello",
+        "fa": "سلام",
+        "hr": "Zdravo",
+        "pt": "Olá",
+        "ru": "Привет",
+        "tr": "Merhaba",
+        "zh": "你好",
+        "zh-CN": "你好",
+        "zh-TW": "你好"
+      },
+      "replies": [
+        "c6LmT5sFuzDWJNeBF",
+        "LERZXR9axkeq5Sv4o"
+      ],
+      "tcount": 1,
+      "tlm": "2026-04-28T02:25:49.383Z"
+    },
+    {
+      "_id": "UrCzfoGTQKU46fb5O",
+      "rid": "eFwou2EY5S7bvYWPY",
+      "msg": "Hi",
+      "ts": "2026-04-26T19:37:38.867Z",
+      "u": {
+        "_id": "piyQREPTDvbWyJQEy",
+        "username": "Dudayev_1",
+        "name": "Dudayev"
+      },
+      "unread": true,
+      "_updatedAt": "2026-04-26T19:37:47.724Z",
+      "md": [
+        {
+          "type": "PARAGRAPH",
+          "value": [
+            {
+              "type": "PLAIN_TEXT",
+              "value": "Hi"
+            }
+          ]
+        }
+      ],
+      "mentions": [],
+      "channels": [],
+      "urls": [],
+      "translationProvider": "google-translate",
+      "translations": {
+        "de": "Hallo",
+        "en": "Hi",
+        "fa": "سلام",
+        "hr": "Bok",
+        "pt": "Oi",
+        "ru": "Привет",
+        "tr": "MERHABA",
+        "zh": "你好",
+        "zh-CN": "你好",
+        "zh-TW": "你好"
+      }
+    },
+    {
+      "_id": "iGH4YnYuMK1Lwnb9m",
+      "rid": "eFwou2EY5S7bvYWPY",
+      "msg": "Hi",
+      "ts": "2026-04-25T22:24:34.359Z",
+      "u": {
+        "_id": "kCNsNdhTSjGGLtJny",
+        "username": "user1989",
+        "name": "test"
+      },
+      "unread": true,
+      "_updatedAt": "2026-04-25T22:24:39.766Z",
+      "md": [
+        {
+          "type": "PARAGRAPH",
+          "value": [
+            {
+              "type": "PLAIN_TEXT",
+              "value": "Hi"
+            }
+          ]
+        }
+      ],
+      "mentions": [],
+      "channels": [],
+      "urls": [],
+      "translationProvider": "google-translate",
+      "translations": {
+        "de": "Hallo",
+        "en": "Hi",
+        "fa": "سلام",
+        "hr": "Bok",
+        "pt": "Oi",
+        "ru": "Привет",
+        "tr": "MERHABA",
+        "zh": "你好",
+        "zh-CN": "你好",
+        "zh-TW": "你好"
+      }
+    },
+    {
+      "_id": "kx6kJsjJV2t4mBdpk",
+      "rid": "eFwou2EY5S7bvYWPY",
+      "msg": "Hi",
+      "ts": "2026-04-25T22:23:38.429Z",
+      "u": {
+        "_id": "Yjhji2F6ZyieTb96s",
+        "username": "umfatima21989",
+        "name": "umftoma1989"
+      },
+      "unread": true,
+      "_updatedAt": "2026-04-25T22:23:44.384Z",
+      "md": [
+        {
+          "type": "PARAGRAPH",
+          "value": [
+            {
+              "type": "PLAIN_TEXT",
+              "value": "Hi"
+            }
+          ]
+        }
+      ],
+      "mentions": [],
+      "channels": [],
+      "urls": [],
+      "translationProvider": "google-translate",
+      "translations": {
+        "de": "Hallo",
+        "en": "Hi",
+        "fa": "سلام",
+        "hr": "Bok",
+        "pt": "Oi",
+        "ru": "Привет",
+        "tr": "MERHABA",
+        "zh": "你好",
+        "zh-CN": "你好",
+        "zh-TW": "你好"
+      }
+    },
+    {
+      "_id": "5hjNBs3QxkFAaneiC",
+      "rid": "eFwou2EY5S7bvYWPY",
+      "msg": "Hi",
+      "ts": "2026-04-25T22:22:57.082Z",
+      "u": {
+        "_id": "kCNsNdhTSjGGLtJny",
+        "username": "user1989",
+        "name": "test"
+      },
+      "unread": true,
+      "_updatedAt": "2026-04-25T22:23:05.360Z",
+      "md": [
+        {
+          "type": "PARAGRAPH",
+          "value": [
+            {
+              "type": "PLAIN_TEXT",
+              "value": "Hi"
+            }
+          ]
+        }
+      ],
+      "mentions": [],
+      "channels": [],
+      "urls": [],
+      "translationProvider": "google-translate",
+      "translations": {
+        "de": "Hallo",
+        "en": "Hi",
+        "fa": "سلام",
+        "hr": "Bok",
+        "pt": "Oi",
+        "ru": "Привет",
+        "tr": "MERHABA",
+        "zh": "你好",
+        "zh-CN": "你好",
+        "zh-TW": "你好"
+      }
+    },
+    {
+      "_id": "EDBoQdzetoXXorXrs",
+      "rid": "eFwou2EY5S7bvYWPY",
+      "msg": "Do anyone know any sample sites that is using rocket chat for community live chat that I can reference ?",
+      "ts": "2026-04-24T07:32:51.412Z",
+      "u": {
+        "_id": "j4LfK5uf2btNnAdXF",
+        "username": "t.stark",
+        "name": "T Stark"
+      },
+      "unread": true,
+      "_updatedAt": "2026-04-25T13:06:28.621Z",
+      "md": [
+        {
+          "type": "PARAGRAPH",
+          "value": [
+            {
+              "type": "PLAIN_TEXT",
+              "value": "Do anyone know any sample sites that is using rocket chat for community live chat that I can reference ?"
+            }
+          ]
+        }
+      ],
+      "mentions": [],
+      "channels": [],
+      "urls": [],
+      "translationProvider": "google-translate",
+      "translations": {
+        "de": "Kennt jemand Beispielseiten, die Rocket.Chat für Community-Live-Chat nutzen, an denen ich mich orientieren kann?",
+        "en": "Do anyone know any sample sites that is using rocket chat for community live chat that I can reference ?",
+        "fa": "آیا کسی سایت نمونه‌ای می‌شناسد که از راکت چت برای چت زنده‌ی انجمنی استفاده کند تا بتوانم به آن مراجعه کنم؟",
+        "hr": "Zna li netko neke primjere stranica koje koriste Rocket Chat za chat uživo u zajednici na koje se mogu pozvati?",
+        "pt": "Alguém conhece algum site que utilize o Rocket.Chat para bate-papo ao vivo em comunidade que eu possa usar como referência?",
+        "ru": "Кто-нибудь знает примеры сайтов, использующих Rocket Chat для организации онлайн-чата, на которые я мог бы сослаться?",
+        "tr": "RocketChat'i canlı topluluk sohbeti için kullanan ve referans olarak kullanabileceğim örnek siteler bilen var mı?",
+        "zh": "请问有人知道有哪些使用 Rocket.Chat 进行社区实时聊天的网站示例可以供我参考吗？",
+        "zh-CN": "请问有人知道有哪些使用 Rocket.Chat 进行社区实时聊天的网站示例可以供我参考吗？",
+        "zh-TW": "請問有人知道有哪些使用 Rocket.Chat 進行社群即時聊天的網站範例可以供我參考嗎？"
+      },
+      "reactions": {
+        ":thumbsup:": {
+          "usernames": [
+            "jit.peter",
+            "iryna7",
+            "YURADNS"
+          ],
+          "names": [
+            "dev.chat",
+            "iryna7",
+            "Юра"
+          ]
+        }
+      }
+    },
+    {
+      "_id": "vxELpgCdNneub88EQ",
+      "rid": "eFwou2EY5S7bvYWPY",
+      "msg": "Hello guys",
+      "ts": "2026-04-24T07:32:11.787Z",
+      "u": {
+        "_id": "j4LfK5uf2btNnAdXF",
+        "username": "t.stark",
+        "name": "T Stark"
+      },
+      "unread": true,
+      "_updatedAt": "2026-04-24T07:32:21.008Z",
+      "md": [
+        {
+          "type": "PARAGRAPH",
+          "value": [
+            {
+              "type": "PLAIN_TEXT",
+              "value": "Hello guys"
+            }
+          ]
+        }
+      ],
+      "mentions": [],
+      "channels": [],
+      "urls": [],
+      "translationProvider": "google-translate",
+      "translations": {
+        "de": "Hallo zusammen!",
+        "en": "Hello guys",
+        "fa": "سلام بچه ها",
+        "hr": "Bok dečki",
+        "pt": "Olá, pessoal",
+        "ru": "Привет, ребята!",
+        "tr": "Merhaba arkadaşlar",
+        "zh": "大家好",
+        "zh-CN": "大家好",
+        "zh-TW": "大家好"
+      }
+    },
+    {
+      "_id": "BptM4JhrhNMYaQd4R",
+      "rid": "eFwou2EY5S7bvYWPY",
+      "msg": "1",
+      "ts": "2026-04-23T12:08:48.379Z",
+      "u": {
+        "_id": "EKnThEkMWSk7yXJpA",
+        "username": "imedix",
+        "name": "김유철"
+      },
+      "unread": true,
+      "_updatedAt": "2026-04-23T12:08:54.164Z",
+      "md": [
+        {
+          "type": "PARAGRAPH",
+          "value": [
+            {
+              "type": "PLAIN_TEXT",
+              "value": "1"
+            }
+          ]
+        }
+      ],
+      "mentions": [],
+      "channels": [],
+      "urls": [],
+      "translationProvider": "google-translate",
+      "translations": {
+        "de": "1",
+        "en": "1",
+        "fa": "۱",
+        "hr": "1",
+        "pt": "1",
+        "ru": "1",
+        "tr": "1",
+        "zh": "1",
+        "zh-CN": "1",
+        "zh-TW": "1"
+      }
+    },
+    {
+      "_id": "iKtN4SEZzS7ePYKk8",
+      "rid": "eFwou2EY5S7bvYWPY",
+      "msg": "Hi Everyone!\n\nCan someone confirm if more than one members can be set as leaders in a room ? If yes, has this behavior been the same from the very beginning or was it somewhat different earlier and changed later ?",
+      "ts": "2026-04-23T04:52:54.043Z",
+      "u": {
+        "_id": "gd4gNmXJbPeFFq7AW",
+        "username": "Sahayak.Sharma",
+        "name": "Sahayak Sharma"
+      },
+      "unread": true,
+      "_updatedAt": "2026-04-30T11:52:20.357Z",
+      "md": [
+        {
+          "type": "PARAGRAPH",
+          "value": [
+            {
+              "type": "PLAIN_TEXT",
+              "value": "Hi Everyone!"
+            }
+          ]
+        },
+        {
+          "type": "LINE_BREAK",
+          "value": null
+        },
+        {
+          "type": "PARAGRAPH",
+          "value": [
+            {
+              "type": "PLAIN_TEXT",
+              "value": "Can someone confirm if more than one members can be set as leaders in a room ? If yes, has this behavior been the same from the very beginning or was it somewhat different earlier and changed later ?"
+            }
+          ]
+        }
+      ],
+      "mentions": [],
+      "channels": [],
+      "urls": [],
+      "translationProvider": "google-translate",
+      "translations": {
+        "de": "Hallo zusammen! Kann mir jemand bestätigen, ob in einem Raum mehrere Mitglieder als Leiter festgelegt werden können? Falls ja, war dieses Verhalten von Anfang an gleich oder war es anfangs etwas anders und wurde später geändert?",
+        "en": "Hi Everyone!,,Can someone confirm if more than one members can be set as leaders in a room ? If yes, has this behavior been the same from the very beginning or was it somewhat different earlier and changed later ?",
+        "fa": "سلام به همگی! کسی می‌تونه تایید کنه که آیا می‌شه بیش از یک عضو رو به عنوان رهبر در یک اتاق تعیین کرد؟ اگه آره، آیا این رفتار از همون اول همینطور بوده یا قبلاً یه کم متفاوت بوده و بعداً تغییر کرده؟",
+        "hr": "Pozdrav svima! Može li netko potvrditi da li se više članova može postaviti kao vođe u sobi? Ako da, je li to ponašanje bilo isto od samog početka ili je ranije bilo nešto drugačije, a kasnije se promijenilo?",
+        "pt": "Olá a todos! Alguém pode confirmar se mais de um membro pode ser definido como líder em uma sala? Se sim, esse comportamento sempre foi o mesmo ou era diferente antes e mudou depois?",
+        "ru": "Привет всем! Может кто-нибудь подтвердить, можно ли назначить более одного участника лидером в комнате? Если да, то было ли это так с самого начала или раньше было несколько иначе, а потом изменилось?",
+        "tr": "Herkese merhaba! Bir odada birden fazla üyenin lider olarak atanabilmesi mümkün mü? Eğer mümkünse, bu durum en başından beri aynı mıydı yoksa daha önce biraz farklı olup daha sonra mı değiştirildi?",
+        "zh": "大家好！请问有人能确认一下，一个房间里是否可以设置多个成员为领导者吗？如果可以，这个功能从一开始就是这样吗？还是之前有所不同，后来才改的？",
+        "zh-CN": "大家好！请问有人能确认一下，一个房间里是否可以设置多个成员为领导者吗？如果可以，这个功能从一开始就是这样吗？还是之前有所不同，后来才改的？",
+        "zh-TW": "大家好！請問有人能確認一下，一個房間裡是否可以設置多個成員為領導者嗎？如果可以，這個功能從一開始就是這樣嗎？還是之前有所不同，後來才改的？"
+      },
+      "replies": [
+        "gd4gNmXJbPeFFq7AW",
+        "CK3EYnrDujs8FTymJ",
+        "JYW7CFYGutRi2qrxP"
+      ],
+      "tcount": 3,
+      "tlm": "2026-04-30T11:52:20.077Z"
+    },
+    {
+      "_id": "LI2ohiClMjyB6MMDT",
+      "rid": "eFwou2EY5S7bvYWPY",
+      "msg": "Dear friend, in the .env file, add or modify the sections as follows: \n// Traefik ports\nTRAEFIK_HTTP_PORT=80\nTRAEFIK_DASHBOARD_PORT=8080\nTRAEFIK_HTTPS_PORT=443\n// MongoDB\nMONGODB_BIND_IP=127.0.0.1\nMONGODB_PORT_NUMBER=27017\nMONGODB_VERSION=8.2\nMONGODB_USER_ID=0\nMONGODB_REPLICA_SET_NAME=rs0\nMONGODB_ADVERTISED_HOSTNAME=mongodb\n// Nats\nNATS_PORT_NUMBER=4222\nNATS_BIND_IP=127.0.0.1\n\nAnd everything will work for you!\nps: // -> #",
+      "tmid": "r4SERm3XpNhdWg3Cq",
+      "tshow": true,
+      "ts": "2026-04-19T04:57:17.467Z",
+      "u": {
+        "_id": "LERZXR9axkeq5Sv4o",
+        "username": "YURADNS",
+        "name": "Юра"
+      },
+      "unread": true,
+      "_updatedAt": "2026-04-19T04:58:53.639Z",
+      "md": [
+        {
+          "type": "PARAGRAPH",
+          "value": [
+            {
+              "type": "PLAIN_TEXT",
+              "value": "Dear friend, in the .env file, add or modify the sections as follows: "
+            }
+          ]
+        },
+        {
+          "type": "PARAGRAPH",
+          "value": [
+            {
+              "type": "PLAIN_TEXT",
+              "value": "// Traefik ports"
+            }
+          ]
+        },
+        {
+          "type": "PARAGRAPH",
+          "value": [
+            {
+              "type": "PLAIN_TEXT",
+              "value": "TRAEFIK_HTTP_PORT=80"
+            }
+          ]
+        },
+        {
+          "type": "PARAGRAPH",
+          "value": [
+            {
+              "type": "PLAIN_TEXT",
+              "value": "TRAEFIK_DASHBOARD_PORT=8080"
+            }
+          ]
+        },
+        {
+          "type": "PARAGRAPH",
+          "value": [
+            {
+              "type": "PLAIN_TEXT",
+              "value": "TRAEFIK_HTTPS_PORT=443"
+            }
+          ]
+        },
+        {
+          "type": "PARAGRAPH",
+          "value": [
+            {
+              "type": "PLAIN_TEXT",
+              "value": "// MongoDB"
+            }
+          ]
+        },
+        {
+          "type": "PARAGRAPH",
+          "value": [
+            {
+              "type": "PLAIN_TEXT",
+              "value": "MONGODB_BIND_IP=127.0.0.1"
+            }
+          ]
+        },
+        {
+          "type": "PARAGRAPH",
+          "value": [
+            {
+              "type": "PLAIN_TEXT",
+              "value": "MONGODB_PORT_NUMBER=27017"
+            }
+          ]
+        },
+        {
+          "type": "PARAGRAPH",
+          "value": [
+            {
+              "type": "PLAIN_TEXT",
+              "value": "MONGODB_VERSION=8.2"
+            }
+          ]
+        },
+        {
+          "type": "PARAGRAPH",
+          "value": [
+            {
+              "type": "PLAIN_TEXT",
+              "value": "MONGODB_USER_ID=0"
+            }
+          ]
+        },
+        {
+          "type": "PARAGRAPH",
+          "value": [
+            {
+              "type": "PLAIN_TEXT",
+              "value": "MONGODB_REPLICA_SET_NAME=rs0"
+            }
+          ]
+        },
+        {
+          "type": "PARAGRAPH",
+          "value": [
+            {
+              "type": "PLAIN_TEXT",
+              "value": "MONGODB_ADVERTISED_HOSTNAME=mongodb"
+            }
+          ]
+        },
+        {
+          "type": "PARAGRAPH",
+          "value": [
+            {
+              "type": "PLAIN_TEXT",
+              "value": "// Nats"
+            }
+          ]
+        },
+        {
+          "type": "PARAGRAPH",
+          "value": [
+            {
+              "type": "PLAIN_TEXT",
+              "value": "NATS_PORT_NUMBER=4222"
+            }
+          ]
+        },
+        {
+          "type": "PARAGRAPH",
+          "value": [
+            {
+              "type": "PLAIN_TEXT",
+              "value": "NATS_BIND_IP=127.0.0.1"
+            }
+          ]
+        },
+        {
+          "type": "LINE_BREAK",
+          "value": null
+        },
+        {
+          "type": "PARAGRAPH",
+          "value": [
+            {
+              "type": "PLAIN_TEXT",
+              "value": "And everything will work for you!"
+            }
+          ]
+        },
+        {
+          "type": "PARAGRAPH",
+          "value": [
+            {
+              "type": "PLAIN_TEXT",
+              "value": "ps: // -> #"
+            }
+          ]
+        }
+      ],
+      "mentions": [],
+      "channels": [],
+      "urls": [],
+      "translationProvider": "google-translate",
+      "translations": {
+        "de": "Lieber Freund, füge in der .env-Datei die folgenden Abschnitte hinzu oder ändere sie: // Traefik-Ports, TRAEFIK_HTTP_PORT=80, TRAEFIK_DASHBOARD_PORT=8080, TRAEFIK_HTTPS_PORT=443, // MongoDB, MONGODB_BIND_IP=127.0.0.1, MONGODB_PORT_NUMBER=27017, MONGODB_VERSION=8.2, MONGODB_USER_ID=0, MONGODB_REPLICA_SET_NAME=rs0, MONGODB_ADVERTISED_HOSTNAME=mongodb, // NAT, NATS_PORT_NUMBER=4222, NATS_BIND_IP=127.0.0.1, Dann sollte alles funktionieren! PS: // -> #",
+        "en": "Dear friend, in the .env file, add or modify the sections as follows: ,// Traefik ports,TRAEFIK_HTTP_PORT=80,TRAEFIK_DASHBOARD_PORT=8080,TRAEFIK_HTTPS_PORT=443,// MongoDB,MONGODB_BIND_IP=127.0.0.1,MONGODB_PORT_NUMBER=27017,MONGODB_VERSION=8.2,MONGODB_USER_ID=0,MONGODB_REPLICA_SET_NAME=rs0,MONGODB_ADVERTISED_HOSTNAME=mongodb,// Nats,NATS_PORT_NUMBER=4222,NATS_BIND_IP=127.0.0.1,,And everything will work for you!,ps: // -> #",
+        "fa": "دوست عزیز، در فایل .env، بخش‌های زیر را اضافه یا اصلاح کنید: ,// Traefik ports,TRAEFIK_HTTP_PORT=80,TRAEFIK_DASHBOARD_PORT=8080,TRAEFIK_HTTPS_PORT=443,// MongoDB,MONGODB_BIND_IP=127.0.0.1,MONGODB_PORT_NUMBER=27017,MONGODB_VERSION=8.2,MONGODB_USER_ID=0,MONGODB_REPLICA_SET_NAME=rs0,MONGODB_ADVERTISED_HOSTNAME=mongodb,// Nats,NATS_PORT_NUMBER=4222,NATS_BIND_IP=127.0.0.1,,و همه چیز برای شما کار خواهد کرد!,ps: // -> #",
+        "hr": "Dragi prijatelju, u .env datoteci dodaj ili izmijeni odjeljke kako slijedi: ,// Traefik portovi,TRAEFIK_HTTP_PORT=80,TRAEFIK_DASHBOARD_PORT=8080,TRAEFIK_HTTPS_PORT=443,// MongoDB,MONGODB_BIND_IP=127.0.0.1,MONGODB_PORT_NUMBER=27017,MONGODB_VERSION=8.2,MONGODB_USER_ID=0,MONGODB_REPLICA_SET_NAME=rs0,MONGODB_ADVERTISED_HOSTNAME=mongodb,// Nats,NATS_PORT_NUMBER=4222,NATS_BIND_IP=127.0.0.1,,I sve će ti raditi!,ps: // -> #",
+        "pt": "Caro amigo, no arquivo .env, adicione ou modifique as seções da seguinte forma: ,// Portas do Traefik,TRAEFIK_HTTP_PORT=80,TRAEFIK_DASHBOARD_PORT=8080,TRAEFIK_HTTPS_PORT=443,// MongoDB,MONGODB_BIND_IP=127.0.0.1,MONGODB_PORT_NUMBER=27017,MONGODB_VERSION=8.2,MONGODB_USER_ID=0,MONGODB_REPLICA_SET_NAME=rs0,MONGODB_ADVERTISED_HOSTNAME=mongodb,// Nats,NATS_PORT_NUMBER=4222,NATS_BIND_IP=127.0.0.1,,E tudo funcionará para você!,ps: // -> #",
+        "ru": "Дорогой друг, в файле .env добавьте или измените следующие разделы: ,// Traefik ports,TRAEFIK_HTTP_PORT=80,TRAEFIK_DASHBOARD_PORT=8080,TRAEFIK_HTTPS_PORT=443,// MongoDB,MONGODB_BIND_IP=127.0.0.1,MONGODB_PORT_NUMBER=27017,MONGODB_VERSION=8.2,MONGODB_USER_ID=0,MONGODB_REPLICA_SET_NAME=rs0,MONGODB_ADVERTISED_HOSTNAME=mongodb,// Nats,NATS_PORT_NUMBER=4222,NATS_BIND_IP=127.0.0.1,,И всё будет работать!,ps: // -> #",
+        "tr": "Sevgili arkadaşım, .env dosyasında aşağıdaki bölümleri ekleyin veya değiştirin: ,// Traefik ports,TRAEFIK_HTTP_PORT=80,TRAEFIK_DASHBOARD_PORT=8080,TRAEFIK_HTTPS_PORT=443,// MongoDB,MONGODB_BIND_IP=127.0.0.1,MONGODB_PORT_NUMBER=27017,MONGODB_VERSION=8.2,MONGODB_USER_ID=0,MONGODB_REPLICA_SET_NAME=rs0,MONGODB_ADVERTISED_HOSTNAME=mongodb,// Nats,NATS_PORT_NUMBER=4222,NATS_BIND_IP=127.0.0.1,,Ve her şey sizin için çalışacak!,ps: // -> #",
+        "zh": "亲爱的朋友，请在 .env 文件中添加或修改以下部分： ,// Traefik 端口,TRAEFIK_HTTP_PORT=80,TRAEFIK_DASHBOARD_PORT=8080,TRAEFIK_HTTPS_PORT=443,// MongoDB,MONGODB_BIND_IP=127.0.0.1,MONGODB_PORT_NUMBER=27017,MONGODB_VERSION=8.2,MONGODB_USER_ID=0,MONGODB_REPLICA_SET_NAME=rs0,MONGODB_ADVERTISED_HOSTNAME=mongodb,// NATS,NATS_PORT_NUMBER=4222,NATS_BIND_IP=127.0.0.1,,这样一切就都能正常工作了！,ps: // -> #",
+        "zh-CN": "亲爱的朋友，请在 .env 文件中添加或修改以下部分：,// Traefik 端口,TRAEFIK_HTTP_PORT=80,TRAEFIK_DASHBOARD_PORT=8080,TRAEFIK_HTTPS_PORT=443,// MongoDB,MONGODB_BIND_IP=127.0.0.1,MONGODB_PORT_NUMBER=27017,MONGODB_VERSION=8.2,MONGODB_USER_ID=0,MONGODB_REPLICA_SET_NAME=rs0,MONGODB_ADVERTISED_HOSTNAME=mongodb,// NATS,NATS_PORT_NUMBER=4222,NATS_BIND_IP=127.0.0.1,,这样一切就都能正常运行了！",
+        "zh-TW": "親愛的朋友，請在 .env 檔案中新增或修改以下部分：,// Traefik 連接埠,TRAEFIK_HTTP_PORT=80,TRAEFIK_DASHBOARD_PORT=8080,TRAEFIK_HTTPS_PORT=443,// MongoDB,MONGODB_BIND_IP=127.0.0.1,MONGODB_PORT_NUMBER=27017,MONGODB_VERSION=8.2,MONGODB_USER_ID=0,MONGODB_REPLICA_SET_NAME=rs0,MONGODB_ADVERTISED,NSTN NATS,NATS_PORT_NUMBER=4222,NATS_BIND_IP=127.0.0.1,,這樣一切就都能正常運作了！"
+      },
+      "editedAt": "2026-04-19T04:58:51.744Z",
+      "editedBy": {
+        "_id": "LERZXR9axkeq5Sv4o",
+        "username": "YURADNS"
+      }
+    },
+    {
+      "_id": "r4SERm3XpNhdWg3Cq",
+      "rid": "eFwou2EY5S7bvYWPY",
+      "msg": "Hello, currently on a fresh Debian 12 install, following the current docker deployment guide does not work, It is not a matter of user error following the guide. \n\nUsing the recommended Traefik reverse proxy, after using docker compose to launch the necessary components (database, traefik, compose.yml) the result is a \"Bad Gateway\" page. This is when configuring it for production use with a domain name and HTTPS.\n\nNo errors are producing in the docker logs for the mongodb, traefik, or rocketchat containers. The temporary traefik \"init\" container does produce some errors, mainly about missing configurations.\n\nThis github issue I believe also is encountering the same issue:\nhttps://github.com/RocketChat/rocketchat-compose/issues/28\n\nI would assume making sure the standard docker deployment guide works on a fresh debian install (the most common environment), would be top priority.",
+      "ts": "2026-04-19T04:47:07.717Z",
+      "u": {
+        "_id": "HkDY3tyPDAE9AaPQC",
+        "username": "shioshop0536",
+        "name": "Jake Mays"
+      },
+      "unread": true,
+      "_updatedAt": "2026-04-23T03:50:09.051Z",
+      "md": [
+        {
+          "type": "PARAGRAPH",
+          "value": [
+            {
+              "type": "PLAIN_TEXT",
+              "value": "Hello, currently on a fresh Debian 12 install, following the current docker deployment guide does not work, It is not a matter of user error following the guide. "
+            }
+          ]
+        },
+        {
+          "type": "LINE_BREAK",
+          "value": null
+        },
+        {
+          "type": "PARAGRAPH",
+          "value": [
+            {
+              "type": "PLAIN_TEXT",
+              "value": "Using the recommended Traefik reverse proxy, after using docker compose to launch the necessary components (database, traefik, compose.yml) the result is a \"Bad Gateway\" page. This is when configuring it for production use with a domain name and HTTPS."
+            }
+          ]
+        },
+        {
+          "type": "LINE_BREAK",
+          "value": null
+        },
+        {
+          "type": "PARAGRAPH",
+          "value": [
+            {
+              "type": "PLAIN_TEXT",
+              "value": "No errors are producing in the docker logs for the mongodb, traefik, or rocketchat containers. The temporary traefik \"init\" container does produce some errors, mainly about missing configurations."
+            }
+          ]
+        },
+        {
+          "type": "LINE_BREAK",
+          "value": null
+        },
+        {
+          "type": "PARAGRAPH",
+          "value": [
+            {
+              "type": "PLAIN_TEXT",
+              "value": "This github issue I believe also is encountering the same issue:"
+            }
+          ]
+        },
+        {
+          "type": "PARAGRAPH",
+          "value": [
+            {
+              "type": "LINK",
+              "value": {
+                "src": {
+                  "type": "PLAIN_TEXT",
+                  "value": "https://github.com/RocketChat/rocketchat-compose/issues/28"
+                },
+                "label": [
+                  {
+                    "type": "PLAIN_TEXT",
+                    "value": "https://github.com/RocketChat/rocketchat-compose/issues/28"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "type": "LINE_BREAK",
+          "value": null
+        },
+        {
+          "type": "PARAGRAPH",
+          "value": [
+            {
+              "type": "PLAIN_TEXT",
+              "value": "I would assume making sure the standard docker deployment guide works on a fresh debian install (the most common environment), would be top priority."
+            }
+          ]
+        }
+      ],
+      "mentions": [],
+      "channels": [],
+      "urls": [
+        {
+          "url": "https://github.com/RocketChat/rocketchat-compose/issues/28",
+          "meta": {
+            "pageTitle": "Traefik-init service generates a dynamic configuration file that contains static configuration elements · Issue #28 · RocketChat/rocketchat-compose · GitHub",
+            "description": "the traefik-init service attempts to write static configuration (entrypoints and redirections) into a dynamic file provider. but the issue is that Traefik apparently does not support defining address or redirections within the providers....",
+            "fbAppId": "1401488693436528",
+            "twitterImage": "https://opengraph.githubassets.com/b9ecf211a54d9d5f14cee3fb23d18898ec462337da8db4b09b7998a14d6f1d28/RocketChat/rocketchat-compose/issues/28",
+            "twitterSite": "@github",
+            "twitterCard": "summary_large_image",
+            "twitterTitle": "Traefik-init service generates a dynamic configuration file that contains static configuration elements · Issue #28 · RocketChat/rocketchat-compose",
+            "twitterDescription": "the traefik-init service attempts to write static configuration (entrypoints and redirections) into a dynamic file provider. but the issue is that Traefik apparently does not support defining addre...",
+            "ogImage": "https://opengraph.githubassets.com/b9ecf211a54d9d5f14cee3fb23d18898ec462337da8db4b09b7998a14d6f1d28/RocketChat/rocketchat-compose/issues/28",
+            "ogImageAlt": "the traefik-init service attempts to write static configuration (entrypoints and redirections) into a dynamic file provider. but the issue is that Traefik apparently does not support defining addre...",
+            "ogImageWidth": "1200",
+            "ogImageHeight": "600",
+            "ogSiteName": "GitHub",
+            "ogType": "object",
+            "ogTitle": "Traefik-init service generates a dynamic configuration file that contains static configuration elements · Issue #28 · RocketChat/rocketchat-compose",
+            "ogUrl": "https://github.com/RocketChat/rocketchat-compose/issues/28",
+            "ogDescription": "the traefik-init service attempts to write static configuration (entrypoints and redirections) into a dynamic file provider. but the issue is that Traefik apparently does not support defining addre...",
+            "ogAuthorUsername": "giomustcode"
+          },
+          "headers": {
+            "contentType": "text/html; charset=utf-8"
+          }
+        }
+      ],
+      "translationProvider": "google-translate",
+      "translations": {
+        "de": "Hallo, ich verwende derzeit eine frische Debian 12-Installation und die Docker-Bereitstellungsanleitung funktioniert nicht. Es liegt nicht an einem Anwendungsfehler. Nach dem Starten der benötigten Komponenten (Datenbank, Traefik, compose.yml) mit Docker Compose und Verwendung des empfohlenen Traefik Reverse-Proxys erhalte ich die Fehlermeldung „Bad Gateway“. Dies tritt auf, wenn ich die Konfiguration für den Produktiveinsatz mit Domainnamen und HTTPS vornehme. In den Docker-Logs der MongoDB-, Traefik- und Rocket.Chat-Container werden keine Fehler angezeigt. Der temporäre Traefik-„init“-Container erzeugt jedoch einige Fehler, hauptsächlich bezüglich fehlender Konfigurationen. Ich glaube, dieses GitHub-Issue beschreibt dasselbe Problem: https://github.com/RocketChat/rocketchat-compose/issues/28. Ich gehe davon aus, dass die Gewährleistung, dass die Standard-Docker-Bereitstellungsanleitung auf einer frischen Debian-Installation (der gängigsten Umgebung) funktioniert, höchste Priorität haben sollte.",
+        "en": "Hello, currently on a fresh Debian 12 install, following the current docker deployment guide does not work, It is not a matter of user error following the guide. ,,Using the recommended Traefik reverse proxy, after using docker compose to launch the necessary components (database, traefik, compose.yml) the result is a \"Bad Gateway\" page. This is when configuring it for production use with a domain name and HTTPS.,,No errors are producing in the docker logs for the mongodb, traefik, or rocketchat containers. The temporary traefik \"init\" container does produce some errors, mainly about missing configurations.,,This github issue I believe also is encountering the same issue:,https://github.com/RocketChat/rocketchat-compose/issues/28,,I would assume making sure the standard docker deployment guide works on a fresh debian install (the most common environment), would be top priority.",
+        "fa": "سلام، در حال حاضر روی یک نصب جدید دبیان ۱۲، پیروی از راهنمای استقرار داکر فعلی کار نمی‌کند، این موضوع به خطای کاربر در پیروی از راهنما مربوط نمی‌شود. با استفاده از پروکسی معکوس Traefik توصیه شده، پس از استفاده از docker compose برای راه‌اندازی اجزای لازم (پایگاه داده، traefik، compose.yml)، نتیجه یک صفحه \"Bad Gateway\" است. این هنگام پیکربندی آن برای استفاده در محیط عملیاتی با نام دامنه و HTTPS است. هیچ خطایی در گزارش‌های داکر برای کانتینرهای mongodb، traefik یا rocketchat ایجاد نمی‌شود. کانتینر موقت \"init\" traefik برخی خطاها را ایجاد می‌کند، عمدتاً در مورد پیکربندی‌های از دست رفته. به نظر من این مشکل گیت‌هاب نیز با همین مشکل مواجه است: https://github.com/RocketChat/rocketchat-compose/issues/28 من فرض می‌کنم اطمینان از اینکه راهنمای استقرار استاندارد داکر روی یک نصب جدید دبیان (رایج‌ترین محیط) کار می‌کند، اولویت اصلی باشد.",
+        "hr": "Pozdrav, trenutno koristim svježu instalaciju Debiana 12 i ne radim prema trenutnom vodiču za implementaciju Dockera. Nije stvar u korisničkoj pogrešci. ,,Korištenjem preporučenog Traefik obrnutog proxyja, nakon korištenja Docker Composea za pokretanje potrebnih komponenti (baza podataka, traefik, compose.yml) rezultat je stranica \"Bad Gateway\". To se događa prilikom konfiguriranja za produkcijsku upotrebu s nazivom domene i HTTPS-om.,,U Docker zapisnicima se ne pojavljuju greške za mongodb, traefik ili rocketchat kontejnere. Privremeni Traefik \"init\" kontejner proizvodi neke greške, uglavnom o nedostajućim konfiguracijama.,,Vjerujem da se i ovaj problem s GitHubom susreće s istim problemom:,https://github.com/RocketChat/rocketchat-compose/issues/28,,Pretpostavljam da bi glavni prioritet bio osigurati da standardni vodič za implementaciju Dockera radi na svježoj instalaciji Debiana (najčešće okruženje).",
+        "pt": "Olá, estou usando uma instalação limpa do Debian 12 e seguir o guia de implantação do Docker não está funcionando. Não se trata de um erro do usuário ao seguir o guia. Ao usar o proxy reverso Traefik recomendado, após executar os componentes necessários (banco de dados, Traefik, compose.yml) com o Docker Compose, recebo uma página de \"Bad Gateway\". Isso ocorre ao configurar para uso em produção com um nome de domínio e HTTPS. Não há erros nos logs do Docker para os contêineres do MongoDB, Traefik ou Rocket.Chat. O contêiner temporário \"init\" do Traefik gera alguns erros, principalmente relacionados a configurações ausentes. Acredito que este problema relatado no GitHub também esteja ocorrendo: https://github.com/RocketChat/rocketchat-compose/issues/28. Presumo que garantir que o guia de implantação padrão do Docker funcione em uma instalação limpa do Debian (o ambiente mais comum) seja a prioridade máxima.",
+        "ru": "Здравствуйте, в данный момент у меня установлена чистая версия Debian 12, и следование текущему руководству по развертыванию Docker не работает. Дело не в ошибке пользователя при следовании руководству. «При использовании рекомендованного обратного прокси Traefik, после запуска необходимых компонентов (база данных, Traefik, compose.yml) с помощью docker compose, появляется страница \"Bad Gateway\". Это происходит при настройке для использования в производственной среде с доменным именем и HTTPS. В логах Docker для контейнеров MongoDB, Traefik и RocketChat ошибок не обнаружено. Временный контейнер Traefik \"init\" выдает некоторые ошибки, в основном связанные с отсутствующими конфигурациями. Полагаю, эта проблема также описана в этом обсуждении на GitHub: https://github.com/RocketChat/rocketchat-compose/issues/28. Предполагаю, что обеспечение работоспособности стандартного руководства по развертыванию Docker на чистой установке Debian (наиболее распространенная среда) должно быть первоочередной задачей.",
+        "tr": "Merhaba, şu anda yeni bir Debian 12 kurulumundayım ve mevcut Docker dağıtım kılavuzunu takip etmek işe yaramıyor. Bu, kılavuzu takip ederken kullanıcı hatasından kaynaklanmıyor. Önerilen Traefik ters proxy'sini kullandıktan sonra, gerekli bileşenleri (veritabanı, traefik, compose.yml) başlatmak için docker compose kullandığımda sonuç \"Bad Gateway\" sayfası oluyor. Bu, alan adı ve HTTPS ile üretim kullanımı için yapılandırıldığında oluyor. MongoDB, Traefik veya RocketChat konteynerleri için Docker günlüklerinde herhangi bir hata oluşmuyor. Geçici Traefik \"init\" konteyneri, çoğunlukla eksik yapılandırmalarla ilgili bazı hatalar üretiyor. Sanırım şu GitHub sorunu da aynı sorunla karşılaşıyor: https://github.com/RocketChat/rocketchat-compose/issues/28. Sanırım en önemli öncelik, standart Docker dağıtım kılavuzunun yeni bir Debian kurulumunda (en yaygın ortam) çalışmasını sağlamaktır.",
+        "zh": "您好，我目前在一个全新的 Debian 12 系统上，按照当前的 Docker 部署指南操作却无法正常工作。这并非是我操作指南时出现错误。我使用了推荐的 Traefik 反向代理，并在使用 Docker Compose 启动必要的组件（数据库、Traefik 和 compose.yml）后，出现了“Bad Gateway”页面。这是在配置生产环境时，使用了域名和 HTTPS。MongoDB、Traefik 和 Rocket.Chat 容器的 Docker 日志中都没有出现任何错误。临时 Traefik“init”容器确实出现了一些错误，主要提示缺少配置。我认为这个 GitHub issue 也遇到了同样的问题：https://github.com/RocketChat/rocketchat-compose/issues/28。我认为确保标准的 Docker 部署指南能够在全新的 Debian 系统（最常见的环境）上正常工作应该是首要任务。",
+        "zh-CN": "您好，我目前在一个全新的 Debian 12 系统上，按照当前的 Docker 部署指南操作却无法正常工作。这并非是我操作指南时出现错误。我使用了推荐的 Traefik 反向代理，并在使用 Docker Compose 启动必要的组件（数据库、Traefik 和 compose.yml）后，出现了“Bad Gateway”页面。这是在配置生产环境时，使用了域名和 HTTPS。MongoDB、Traefik 和 Rocket.Chat 容器的 Docker 日志中都没有出现任何错误。临时 Traefik“init”容器确实出现了一些错误，主要提示缺少配置。我认为这个 GitHub issue 也遇到了同样的问题：https://github.com/RocketChat/rocketchat-compose/issues/28。我认为确保标准的 Docker 部署指南能够在全新的 Debian 系统（最常见的环境）上正常工作应该是首要任务。",
+        "zh-TW": "您好，我目前在一個全新的 Debian 12 系統上，按照目前的 Docker 部署指南操作卻無法正常運作。這並非是我操作指南時出現錯誤。我使用了建議的 Traefik 反向代理，並在使用 Docker Compose 啟動必要的元件（資料庫、Traefik 和 compose.yml）後，出現了「Bad Gateway」頁面。這是在配置生產環境時，使用了網域名稱和 HTTPS。 MongoDB、Traefik 和 Rocket.Chat 容器的 Docker 日誌中都沒有出現任何錯誤。臨時 Traefik“init”容器確實出現了一些錯誤，主要提示缺少配置。我認為這個 GitHub issue 也遇到了同樣的問題：https://github.com/RocketChat/rocketchat-compose/issues/28。我認為確保標準的 Docker 部署指南能夠在全新的 Debian 系統（最常見的環境）上正常運作應該是首要任務。"
+      },
+      "replies": [
+        "HkDY3tyPDAE9AaPQC",
+        "LERZXR9axkeq5Sv4o"
+      ],
+      "tcount": 4,
+      "tlm": "2026-04-23T03:50:08.640Z"
+    },
+    {
+      "_id": "eRQczM4P3r6jZRZrC",
+      "rid": "eFwou2EY5S7bvYWPY",
+      "msg": "Hi everyone! Here in RocketChat, the * symbol (and other symbols) are used to format text. How can I disable this behavior? Does anyone know?",
+      "ts": "2026-04-15T10:13:02.701Z",
+      "u": {
+        "_id": "384ZXfBrBNfcqJ9X5",
+        "username": "andrey.y",
+        "name": "Andrey Y"
+      },
+      "unread": true,
+      "_updatedAt": "2026-04-16T12:57:01.713Z",
+      "md": [
+        {
+          "type": "PARAGRAPH",
+          "value": [
+            {
+              "type": "PLAIN_TEXT",
+              "value": "Hi everyone! Here in RocketChat, the * symbol (and other symbols) are used to format text. How can I disable this behavior? Does anyone know?"
+            }
+          ]
+        }
+      ],
+      "mentions": [],
+      "channels": [],
+      "urls": [],
+      "translationProvider": "google-translate",
+      "translations": {
+        "de": "Hallo zusammen! Hier in Rocket.Chat werden * (und andere Symbole) zur Textformatierung verwendet. Wie kann ich das deaktivieren? Weiß das jemand?",
+        "en": "Hi everyone! Here in RocketChat, the * symbol (and other symbols) are used to format text. How can I disable this behavior? Does anyone know?",
+        "fa": "سلام به همه! اینجا در راکت‌چت، از علامت * (و سایر نمادها) برای قالب‌بندی متن استفاده می‌شود. چطور می‌توانم این رفتار را غیرفعال کنم؟ کسی می‌داند؟",
+        "hr": "Pozdrav svima! Ovdje u RocketChatu, simbol * (i ostali simboli) se koriste za formatiranje teksta. Kako mogu onemogućiti ovo ponašanje? Zna li netko?",
+        "pt": "Olá a todos! Aqui no RocketChat, o símbolo * (e outros símbolos) são usados para formatar texto. Como posso desativar esse comportamento? Alguém sabe?",
+        "ru": "Привет всем! В RocketChat для форматирования текста используется символ * (и другие символы). Как это отключить? Кто-нибудь знает?",
+        "tr": "Herkese merhaba! RocketChat'te * sembolü (ve diğer semboller) metni biçimlendirmek için kullanılıyor. Bu davranışı nasıl devre dışı bırakabilirim? Bilen var mı?",
+        "zh": "大家好！在 RocketChat 中，星号 (*)（以及其他符号）用于格式化文本。请问如何禁用此功能？有人知道吗？",
+        "zh-CN": "大家好！在 RocketChat 中，星号 (*)（以及其他符号）用于格式化文本。请问如何禁用此功能？有人知道吗？",
+        "zh-TW": "大家好！在 RocketChat 中，星號 (*)（以及其他符號）用於格式化文字。請問如何停用此功能？有人知道嗎？"
+      },
+      "replies": [
+        "384ZXfBrBNfcqJ9X5",
+        "cRdvnt3Dpn5PBuYki",
+        "CK3EYnrDujs8FTymJ"
+      ],
+      "tcount": 6,
+      "tlm": "2026-04-16T12:57:01.496Z"
+    },
+    {
+      "_id": "5BpYR7h5Fb7bGaSnZ",
+      "rid": "eFwou2EY5S7bvYWPY",
+      "msg": "Hiii",
+      "ts": "2026-04-10T18:58:25.491Z",
+      "u": {
+        "_id": "yqoQ4yqAdMnTXvgcP",
+        "username": "arthur.fosbury",
+        "name": "Arthur Fosbury"
+      },
+      "unread": true,
+      "_updatedAt": "2026-04-10T18:58:31.125Z",
+      "md": [
+        {
+          "type": "PARAGRAPH",
+          "value": [
+            {
+              "type": "PLAIN_TEXT",
+              "value": "Hiii"
+            }
+          ]
+        }
+      ],
+      "mentions": [],
+      "channels": [],
+      "urls": [],
+      "translationProvider": "google-translate",
+      "translations": {
+        "de": "Das",
+        "en": "This",
+        "fa": "این",
+        "hr": "Ovaj",
+        "pt": "Esse",
+        "ru": "Этот",
+        "tr": "Bu",
+        "zh": "这",
+        "zh-CN": "这",
+        "zh-TW": "這"
+      }
+    },
+    {
+      "_id": "Pp0625ub4zlYGkgN3",
+      "rid": "eFwou2EY5S7bvYWPY",
+      "msg": "эй привет! я тоже из России ! у меня всё норм работает, тоже собственный сервер. надо посмотреть место у тебя есть на диске или нет, базу данных проверить, логи посмотреть при загрузки .",
+      "tmid": "YyGCHMobjJQYZFxPL",
+      "tshow": true,
+      "ts": "2026-04-10T14:45:07.779Z",
+      "u": {
+        "_id": "LERZXR9axkeq5Sv4o",
+        "username": "YURADNS",
+        "name": "Юра"
+      },
+      "unread": true,
+      "_updatedAt": "2026-04-10T14:45:11.717Z",
+      "md": [
+        {
+          "type": "PARAGRAPH",
+          "value": [
+            {
+              "type": "PLAIN_TEXT",
+              "value": "эй привет! я тоже из России ! у меня всё норм работает, тоже собственный сервер. надо посмотреть место у тебя есть на диске или нет, базу данных проверить, логи посмотреть при загрузки ."
+            }
+          ]
+        }
+      ],
+      "mentions": [],
+      "channels": [],
+      "urls": [],
+      "translationProvider": "google-translate",
+      "translations": {
+        "de": "Hey, hallo! Ich komme auch aus Russland! Bei mir läuft alles einwandfrei, ich habe auch einen eigenen Server. Ich muss prüfen, ob du genügend Speicherplatz hast, die Datenbank checken und mir die Boot-Logs ansehen.",
+        "en": "Hey, hi! I'm from Russia too! Everything's working fine for me, I also have my own server. I need to check if you have enough disk space, check the database, and look at the boot logs.",
+        "fa": "سلام، سلام! من هم اهل روسیه هستم! همه چیز برای من خوب کار می‌کند، من سرور خودم را هم دارم. باید بررسی کنم که آیا فضای دیسک کافی دارید، پایگاه داده را بررسی کنم و به گزارش‌های بوت نگاه کنم.",
+        "hr": "Hej, bok! I ja sam iz Rusije! Sve mi radi kako treba, imam i vlastiti server. Moram provjeriti imaš li dovoljno prostora na disku, provjeriti bazu podataka i pogledati zapise o pokretanju.",
+        "pt": "Olá! Eu também sou da Rússia! Tudo está funcionando perfeitamente por aqui, eu também tenho meu próprio servidor. Preciso verificar se você tem espaço em disco suficiente, checar o banco de dados e analisar os logs de inicialização.",
+        "ru": "эй привет! я тоже из России ! у меня всё норм работает, тоже собственный сервер. надо посмотреть место у тебя есть на диске или нет, базу данных проверить, логи посмотреть при загрузки .",
+        "tr": "Merhaba! Ben de Rusya'danım! Benim için her şey yolunda, benim de kendi sunucum var. Yeterli disk alanınız olup olmadığını kontrol etmem, veritabanına bakmam ve önyükleme günlüklerine göz atmam gerekiyor.",
+        "zh": "嗨！我也是俄罗斯人！我这边一切正常，我也有自己的服务器。我需要检查一下你的磁盘空间是否足够，检查一下数据库，还要查看一下启动日志。",
+        "zh-CN": "嗨！我也是俄罗斯人！我这边一切正常，我也有自己的服务器。我需要检查一下你的磁盘空间是否足够，检查一下数据库，还要查看一下启动日志。",
+        "zh-TW": "嗨！我也是俄羅斯人！我這邊一切正常，我也有自己的伺服器。我需要檢查一下你的磁碟空間是否足夠，檢查一下資料庫，也要查看啟動日誌。"
+      }
+    },
+    {
+      "_id": "PZaAGEY8oYqrQJtwx",
+      "rid": "eFwou2EY5S7bvYWPY",
+      "msg": "Here it works better than on my server.. but I can see that the process and the indicator of uploading is changed.",
+      "ts": "2026-04-10T14:07:48.522Z",
+      "u": {
+        "_id": "384ZXfBrBNfcqJ9X5",
+        "username": "andrey.y",
+        "name": "Andrey Y"
+      },
+      "unread": true,
+      "_updatedAt": "2026-04-10T14:07:53.997Z",
+      "md": [
+        {
+          "type": "PARAGRAPH",
+          "value": [
+            {
+              "type": "PLAIN_TEXT",
+              "value": "Here it works better than on my server.. but I can see that the process and the indicator of uploading is changed."
+            }
+          ]
+        }
+      ],
+      "mentions": [],
+      "channels": [],
+      "urls": [],
+      "translationProvider": "google-translate",
+      "translations": {
+        "de": "Hier funktioniert es besser als auf meinem Server… aber ich kann sehen, dass sich der Vorgang und die Anzeige des Uploads geändert haben.",
+        "en": "Here it works better than on my server.. but I can see that the process and the indicator of uploading is changed.",
+        "fa": "اینجا بهتر از سرور من کار می‌کند... اما می‌توانم ببینم که فرآیند و نشانگر آپلود تغییر کرده است.",
+        "hr": "Ovdje radi bolje nego na mom serveru.. ali vidim da su se proces i indikator učitavanja promijenili.",
+        "pt": "Aqui funciona melhor do que no meu servidor... mas percebo que o processo e o indicador de upload mudaram.",
+        "ru": "Здесь всё работает лучше, чем на моём сервере... но я вижу, что процесс и индикатор загрузки изменились.",
+        "tr": "Burada benim sunucumdan daha iyi çalışıyor... ama yükleme sürecinin ve göstergesinin değiştiğini görebiliyorum.",
+        "zh": "在这里运行得比在我的服务器上好……但我可以看到上传过程和上传指示器发生了变化。",
+        "zh-CN": "在这里运行得比在我的服务器上好……但我可以看到上传过程和上传指示器发生了变化。",
+        "zh-TW": "在這裡運行得比在我的伺服器上好……但我可以看到上傳過程和上傳指示器發生了變化。"
+      }
+    },
+    {
+      "_id": "etqMyBuvbWtDNDAm3",
+      "rid": "eFwou2EY5S7bvYWPY",
+      "ts": "2026-04-10T14:06:12.116Z",
+      "msg": "",
+      "groupable": false,
+      "file": {
+        "_id": "Px2xBXL2wYysk4dkj",
+        "name": "труба_лат.png",
+        "type": "image/png",
+        "size": 305118,
+        "format": "png",
+        "typeGroup": "image"
+      },
+      "files": [
+        {
+          "_id": "Px2xBXL2wYysk4dkj",
+          "name": "труба_лат.png",
+          "type": "image/png",
+          "size": 305118,
+          "format": "png",
+          "typeGroup": "image"
+        }
+      ],
+      "attachments": [
+        {
+          "title": "труба_лат.png",
+          "title_link": "/file-upload/Px2xBXL2wYysk4dkj/%D1%82%D1%80%D1%83%D0%B1%D0%B0_%D0%BB%D0%B0%D1%82.png",
+          "title_link_download": true,
+          "image_dimensions": {
+            "width": 500,
+            "height": 500
+          },
+          "image_preview": "/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAgACADASIAAhEBAxEB/8QAGgAAAgIDAAAAAAAAAAAAAAAABQYDBwABBP/EACcQAAEEAQMDAwUAAAAAAAAAAAIBAwQFEQAGEiExYRNBURUWIjJC/8QAFwEAAwEAAAAAAAAAAAAAAAAAAAUGBP/EACERAAIBAwMFAAAAAAAAAAAAAAECAAMREhMiMSEjYXGB/9oADAMBAAIRAxEAPwCrIkn0jTCYUfZdXXDg2NrtGrdAEFzsimXHpoNt+iBpUXcNQKzV/QhROOfOtbviW9hSssSbBICx30IPSLAqOe3TUnlSdsHNpTFKgGSdYSGjWG07IuHsAyKkTYL1XxqLbO6qqxo5syurzhnFPiWf6TXHYwr3cD8dmtdCPHRsRJ58seoqe+NMX0Bivpm4dmbMZUPmZB0RxdCqKKkY88GD9wi7exB1Db2DT4orivMr3Fzr01m4oYxXxmEpOwjLmoEucF8aA0162n4LjPzotuezEdlSH1TmqOIg6V0jVZ9Nvk31Ag3rK2ub6dMuHnikONiJYbASVEFE7YRNOdXbv3e1ZEeWSyH4qc21Lvjzpb+1ivI7UyrfBtw0y4053TzqWLYx9pQ5cRTCVOkDxLgvQU05bePMWhSGtaf/2Q==",
+          "image_url": "/file-upload/Px2xBXL2wYysk4dkj/%D1%82%D1%80%D1%83%D0%B1%D0%B0_%D0%BB%D0%B0%D1%82.png",
+          "image_type": "image/png",
+          "image_size": 305118,
+          "type": "file",
+          "fileId": "Px2xBXL2wYysk4dkj"
+        }
+      ],
+      "u": {
+        "_id": "384ZXfBrBNfcqJ9X5",
+        "username": "andrey.y",
+        "name": "Andrey Y"
+      },
+      "unread": true,
+      "_updatedAt": "2026-04-10T14:06:12.311Z",
+      "mentions": [],
+      "channels": [],
+      "urls": []
+    },
+    {
+      "_id": "JD6xt7nuHfAwCo57p",
+      "rid": "eFwou2EY5S7bvYWPY",
+      "msg": "I'll try to upload a image here now, sorry for it",
+      "ts": "2026-04-10T14:04:31.912Z",
+      "u": {
+        "_id": "384ZXfBrBNfcqJ9X5",
+        "username": "andrey.y",
+        "name": "Andrey Y"
+      },
+      "unread": true,
+      "_updatedAt": "2026-04-10T14:04:37.832Z",
+      "md": [
+        {
+          "type": "PARAGRAPH",
+          "value": [
+            {
+              "type": "PLAIN_TEXT",
+              "value": "I'll try to upload a image here now, sorry for it"
+            }
+          ]
+        }
+      ],
+      "mentions": [],
+      "channels": [],
+      "urls": [],
+      "translationProvider": "google-translate",
+      "translations": {
+        "de": "Ich versuche jetzt, hier ein Bild hochzuladen, Entschuldigung dafür.",
+        "en": "I'll try to upload a image here now, sorry for it",
+        "fa": "الان سعی می‌کنم عکس رو اینجا آپلود کنم، ببخشید.",
+        "hr": "Pokušat ću sad ovdje ubaciti sliku, oprostite.",
+        "pt": "Vou tentar enviar uma imagem aqui agora, desculpe por isso.",
+        "ru": "Сейчас попробую загрузить сюда изображение, извините за задержку.",
+        "tr": "Şimdi buraya bir resim yüklemeye çalışacağım, kusura bakmayın.",
+        "zh": "我现在就试着上传一张图片，抱歉。",
+        "zh-CN": "我现在就试着上传一张图片，抱歉。",
+        "zh-TW": "我現在就試著上傳一張圖片，抱歉。"
+      }
+    },
+    {
+      "_id": "YyGCHMobjJQYZFxPL",
+      "rid": "eFwou2EY5S7bvYWPY",
+      "msg": "Hello everyone!\nSince February, I’ve been experiencing some strange issues with sending and receiving files — images, Excel files, everything uploads and downloads very slowly.\nDoes anyone feel the same, or is it just my case?\nMy Rocket is self-hosted, and I’m in Russia. I have a few suspicions:\n-incorrect behavior of RocketChat\n-storage type (I use GridFS)\n-regional blocking and related problems\nI’d like to rule out the first cause before trying to solve more difficult issues.\nI understand there’s a good chance the issue is the storage type, but this problem appeared very suddenly, not gradually.",
+      "ts": "2026-04-10T14:03:21.288Z",
+      "u": {
+        "_id": "384ZXfBrBNfcqJ9X5",
+        "username": "andrey.y",
+        "name": "Andrey Y"
+      },
+      "unread": true,
+      "_updatedAt": "2026-04-15T10:24:49.955Z",
+      "md": [
+        {
+          "type": "PARAGRAPH",
+          "value": [
+            {
+              "type": "PLAIN_TEXT",
+              "value": "Hello everyone!"
+            }
+          ]
+        },
+        {
+          "type": "PARAGRAPH",
+          "value": [
+            {
+              "type": "PLAIN_TEXT",
+              "value": "Since February, I’ve been experiencing some strange issues with sending and receiving files — images, Excel files, everything uploads and downloads very slowly."
+            }
+          ]
+        },
+        {
+          "type": "PARAGRAPH",
+          "value": [
+            {
+              "type": "PLAIN_TEXT",
+              "value": "Does anyone feel the same, or is it just my case?"
+            }
+          ]
+        },
+        {
+          "type": "PARAGRAPH",
+          "value": [
+            {
+              "type": "PLAIN_TEXT",
+              "value": "My Rocket is self-hosted, and I’m in Russia. I have a few suspicions:"
+            }
+          ]
+        },
+        {
+          "type": "PARAGRAPH",
+          "value": [
+            {
+              "type": "PLAIN_TEXT",
+              "value": "-incorrect behavior of RocketChat"
+            }
+          ]
+        },
+        {
+          "type": "PARAGRAPH",
+          "value": [
+            {
+              "type": "PLAIN_TEXT",
+              "value": "-storage type (I use GridFS)"
+            }
+          ]
+        },
+        {
+          "type": "PARAGRAPH",
+          "value": [
+            {
+              "type": "PLAIN_TEXT",
+              "value": "-regional blocking and related problems"
+            }
+          ]
+        },
+        {
+          "type": "PARAGRAPH",
+          "value": [
+            {
+              "type": "PLAIN_TEXT",
+              "value": "I’d like to rule out the first cause before trying to solve more difficult issues."
+            }
+          ]
+        },
+        {
+          "type": "PARAGRAPH",
+          "value": [
+            {
+              "type": "PLAIN_TEXT",
+              "value": "I understand there’s a good chance the issue is the storage type, but this problem appeared very suddenly, not gradually."
+            }
+          ]
+        }
+      ],
+      "mentions": [],
+      "channels": [],
+      "urls": [],
+      "translationProvider": "google-translate",
+      "translations": {
+        "de": "Hallo zusammen! Seit Februar habe ich seltsame Probleme beim Senden und Empfangen von Dateien – Bilder, Excel-Dateien, alles wird extrem langsam hoch- und heruntergeladen. Hat jemand ähnliche Erfahrungen gemacht, oder bin ich der Einzige? Mein Rocket.Chat-Server ist selbst gehostet, und ich befinde mich in Russland. Ich habe ein paar Vermutungen: – Fehlfunktionen von Rocket.Chat, – Speichertyp (ich nutze GridFS), – regionale Sperren und damit verbundene Probleme. Ich möchte die erste Ursache ausschließen, bevor ich mich mit komplexeren Problemen befasse. Mir ist bewusst, dass der Speichertyp wahrscheinlich die Ursache ist, aber das Problem trat sehr plötzlich auf, nicht allmählich.",
+        "en": "Hello everyone!,Since February, I’ve been experiencing some strange issues with sending and receiving files — images, Excel files, everything uploads and downloads very slowly.,Does anyone feel the same, or is it just my case?,My Rocket is self-hosted, and I’m in Russia. I have a few suspicions:,-incorrect behavior of RocketChat,-storage type (I use GridFS),-regional blocking and related problems,I’d like to rule out the first cause before trying to solve more difficult issues.,I understand there’s a good chance the issue is the storage type, but this problem appeared very suddenly, not gradually.",
+        "fa": "سلام به همه!، از ماه فوریه، من با مشکلات عجیبی در ارسال و دریافت فایل‌ها مواجه شده‌ام - تصاویر، فایل‌های اکسل، همه چیز خیلی کند آپلود و دانلود می‌شود. آیا کسی همین احساس را دارد یا فقط مشکل من این است؟، راکت من میزبان شخصی دارد و من در روسیه هستم. چند مورد مشکوک دارم: - رفتار نادرست راکت‌چت، - نوع ذخیره‌سازی (من از GridFS استفاده می‌کنم)، - مسدود شدن منطقه‌ای و مشکلات مرتبط، می‌خواهم قبل از تلاش برای حل مشکلات دشوارتر، علت اول را رد کنم. می‌دانم که احتمال زیادی وجود دارد که مشکل از نوع ذخیره‌سازی باشد، اما این مشکل خیلی ناگهانی و نه به تدریج ظاهر شده است.",
+        "hr": "Pozdrav svima!,Od veljače imam neke čudne probleme sa slanjem i primanjem datoteka - slike, Excel datoteke, sve se vrlo sporo učitava i preuzima.,Osjeća li netko isto ili je to samo moj slučaj?,Moj Rocket ima vlastiti hosting i nalazim se u Rusiji. Imam nekoliko sumnji:,-neispravno ponašanje RocketChata,-vrsta pohrane (koristim GridFS),-regionalno blokiranje i srodni problemi,Želio bih isključiti prvi uzrok prije nego što pokušam riješiti teže probleme.,Razumijem da postoji velika vjerojatnost da je problem vrsta pohrane, ali ovaj se problem pojavio vrlo iznenada, a ne postupno.",
+        "pt": "Olá a todos! Desde fevereiro, tenho enfrentado alguns problemas estranhos com o envio e recebimento de arquivos — imagens, planilhas do Excel, tudo carrega e baixa muito lentamente. Alguém mais está com o mesmo problema, ou é só comigo? Meu Rocket.Chat é auto-hospedado e estou na Rússia. Tenho algumas suspeitas: - comportamento incorreto do Rocket.Chat, - tipo de armazenamento (uso GridFS), - bloqueio regional e problemas relacionados. Gostaria de descartar a primeira causa antes de tentar resolver problemas mais complexos. Entendo que há uma boa chance de o problema ser o tipo de armazenamento, mas ele surgiu repentinamente, não gradualmente.",
+        "ru": "Здравствуйте! С февраля у меня возникли странные проблемы с отправкой и получением файлов — изображения, файлы Excel, всё загружается и скачивается очень медленно. Кто-нибудь сталкивался с подобной проблемой, или это только у меня? Мой Rocket размещен на собственном сервере, и я нахожусь в России. У меня есть несколько подозрений: - некорректная работа RocketChat; - тип хранилища (я использую GridFS); - региональная блокировка и связанные с ней проблемы. Я хотел бы исключить первую причину, прежде чем пытаться решить более сложные проблемы. Я понимаю, что есть большая вероятность, что проблема в типе хранилища, но эта проблема появилась очень внезапно, а не постепенно.",
+        "tr": "Herkese merhaba! Şubat ayından beri dosya gönderme ve alma konusunda garip sorunlar yaşıyorum - resimler, Excel dosyaları, her şey çok yavaş yükleniyor ve indiriliyor. Aynı şeyi hisseden var mı, yoksa sadece benim durumumda mı? RocketChat sunucum kendi sunucumda ve Rusya'dayım. Birkaç şüphem var: - RocketChat'in yanlış davranışı, - Depolama türü (GridFS kullanıyorum), - Bölgesel engelleme ve ilgili sorunlar. Daha zor sorunları çözmeye çalışmadan önce ilk nedeni elemek istiyorum. Sorunun depolama türüyle ilgili olma ihtimalinin yüksek olduğunu anlıyorum, ancak bu sorun kademeli olarak değil, çok aniden ortaya çıktı.",
+        "zh": "大家好！从二月份开始，我的文件收发出现了一些奇怪的问题——图片、Excel 文件等等，所有文件的上传和下载速度都非常慢。有人遇到过同样的情况吗？还是只有我这样？我的 RocketChat 是自托管的，我人在俄罗斯。我有一些怀疑：- RocketChat 本身存在问题；- 存储类型（我使用的是 GridFS）；- 区域限制及相关问题。我想先排除第一个原因，然后再尝试解决更复杂的问题。我知道存储类型很可能是问题所在，但这个问题出现得非常突然，而不是逐渐发生的。",
+        "zh-CN": "大家好！从二月份开始，我的文件收发出现了一些奇怪的问题——图片、Excel 文件等等，所有文件的上传和下载速度都非常慢。有人遇到过同样的情况吗？还是只有我这样？我的 RocketChat 是自托管的，我人在俄罗斯。我有一些怀疑：- RocketChat 本身存在问题；- 存储类型（我使用的是 GridFS）；- 区域限制及相关问题。我想先排除第一个原因，然后再尝试解决更复杂的问题。我知道存储类型很可能是问题所在，但这个问题出现得非常突然，而不是逐渐发生的。",
+        "zh-TW": "大家好！從二月開始，我的文件收發出現了一些奇怪的問題——圖片、Excel 文件等等，所有文件的上傳和下載速度都非常慢。有人遇過同樣的情況嗎？還是只有我這樣？我的 RocketChat 是自架的，我人在俄羅斯。我有一些懷疑：- RocketChat 本身有問題；- 儲存類型（我使用的是 GridFS）；- 區域限制及相關問題。我想先排除第一個原因，然後再嘗試解決更複雜的問題。我知道儲存類型很可能是問題所在，但這個問題出現得非常突然，而不是逐漸發生的。"
+      },
+      "replies": [
+        "384ZXfBrBNfcqJ9X5",
+        "LERZXR9axkeq5Sv4o"
+      ],
+      "tcount": 5,
+      "tlm": "2026-04-11T15:06:46.871Z"
+    }
+  ]
+}
